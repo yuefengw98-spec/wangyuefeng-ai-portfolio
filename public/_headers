@@ -4,7 +4,7 @@
 /share/*
   Cache-Control: no-cache, no-store, must-revalidate
 
-/assets/share/portfolio-share-thumb-v21.jpg
+/assets/share/portfolio-share-thumb-v22.jpg
   Cache-Control: public, max-age=300
 
 /assets/share/*

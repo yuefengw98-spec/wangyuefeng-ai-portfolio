@@ -665,3 +665,14 @@
   .share-option-grid .btn:last-child{grid-column:auto}
   .share-toast{bottom:calc(88px + env(safe-area-inset-bottom));white-space:nowrap}
 }
+
+/* V22 layout refinement */
+.about-tags{grid-column:1 / -1;justify-content:center;margin-top:26px}
+@media (max-width: 960px){
+  .about-tags{justify-content:flex-start}
+}
+@media (max-width: 620px){
+  .hero-portrait{top:6px;right:2px;width:118px}
+  .hero-portrait img{object-position:center 36%}
+  .hero-content{padding-top:126px}
+}
