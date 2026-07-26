@@ -1,0 +1,1310 @@
+{
+  "projects": [
+    {
+      "id": "S01",
+      "slug": "skill-os",
+      "title": "AI Workflow Skill OS",
+      "category": "AI Native Workflow",
+      "status": "旗舰项目",
+      "summary": "将高频知识工作拆成可调用、可组合、可质检的 AI 能力系统。",
+      "image": "assets/projects/s01/s01_skill_os_cover_clean.png",
+      "gallery": [
+        "assets/projects/s01/s01_skill_os_structure_clean.png",
+        "assets/projects/s01/s01_skill_os_qc.png"
+      ],
+      "metrics": [
+        "75 个原子 Skill",
+        "10 条 Workflow",
+        "5 个 Skill Pack"
+      ],
+      "role": "发起人、系统设计与能力库维护者",
+      "route": "#/projects/skill-os",
+      "context": "研究、内容、产品和正式文件交付并不是一句 Prompt 能完成的单步任务，而是连续、可追溯的工作流程。",
+      "workflow": [
+        "识别高频任务",
+        "定义 Trigger 与 Input",
+        "拆解 Workflow",
+        "加载 Guardrails",
+        "执行 Quality Check",
+        "输出与归档"
+      ],
+      "results": [
+        "形成 75 个原子 Skill、10 条组合 Workflow 与 5 个 Skill Pack。",
+        "覆盖研究检索、数据处理、内容生产、产品原型与正式交付。",
+        "在求职材料、学术研究、网站开发和多文件交付中持续复用。"
+      ],
+      "guardrails": [
+        "个人能力系统，不宣称为商业化平台。",
+        "私有资料只展示结构和脱敏案例。"
+      ]
+    },
+    {
+      "id": "S02",
+      "slug": "xhs-research-studio",
+      "title": "XHS Research Studio",
+      "category": "AI Product / Research Tool",
+      "status": "已上线产品",
+      "summary": "面向新闻传播、平台研究和内容分析的轻量化样本研究工作台。",
+      "image": "assets/projects/s02/s02_xhs_product.png",
+      "gallery": [
+        "assets/projects/s02/s02_xhs_workflow.png"
+      ],
+      "metrics": [
+        "5 步 Workflow",
+        "6 项核心能力",
+        "CSV / JSON 输出"
+      ],
+      "role": "产品定位、工作流拆解、功能规划、界面与输出逻辑设计",
+      "route": "#/projects/xhs-research-studio",
+      "external": "https://yuefengw98-spec.github.io/xhs-research-studio/",
+      "context": "公开样本研究常散落在 JSON、Excel 和文档中，编码、备注、进度和导出之间缺少连续工作流。",
+      "workflow": [
+        "创建项目",
+        "导入样本",
+        "编码与备注",
+        "筛选和质量检查",
+        "导出与归档"
+      ],
+      "results": [
+        "完成可访问的网页产品与产品介绍书。",
+        "实现项目建档、JSON 导入、编码、筛选、检查与导出。",
+        "支持 CSV、JSON 与研究说明输出。"
+      ],
+      "guardrails": [
+        "不宣传自动化批量抓取。",
+        "不替代研究设计，也不自动决定编码结果。",
+        "强调公开样本、人工编码和过程可追溯。"
+      ],
+      "subtitle": "让公开样本的整理、编码与输出，成为清晰、可追溯、可沉淀的研究流程。",
+      "reflection": "好的研究工具不是替研究者下结论，而是减少整理成本、保留判断过程并提高可追溯性。"
+    },
+    {
+      "id": "S03",
+      "slug": "dada-ai-workflow",
+      "title": "搭搭 AI 内容工作流助手",
+      "category": "AI Workflow Product",
+      "status": "可运行原型",
+      "summary": "把模糊需求转成结构化 Prompt，并提供继续执行和优化路径。",
+      "image": "assets/projects/s03/s03_dada_product.png",
+      "gallery": [
+        "assets/projects/s03/s03_dada_modules.png"
+      ],
+      "metrics": [
+        "6 大内容模块",
+        "Streamlit 原型",
+        "GitHub / Cloud 部署"
+      ],
+      "role": "产品策划、模块设计、Prompt 逻辑、界面原型与部署",
+      "route": "#/projects/dada-ai-workflow",
+      "external": "https://jefe5maodmebpf6v2bcppd.streamlit.app/#about",
+      "context": "普通用户常知道想做什么，却难以一次性说清目标对象、平台、风格、素材和输出要求。",
+      "workflow": [
+        "选择任务",
+        "补充背景",
+        "生成 Prompt",
+        "复制执行",
+        "选择优化方向",
+        "保存与复用"
+      ],
+      "results": [
+        "完成 Streamlit 可运行原型。",
+        "形成六模块工作台和说明文档。",
+        "完成 GitHub 与云端部署流程。"
+      ],
+      "guardrails": [
+        "当前是轻量原型，不是完整 SaaS。",
+        "复杂任务仍需用户核验生成结果。"
+      ]
+    },
+    {
+      "id": "S04",
+      "slug": "ai-rag-teaching-kb",
+      "title": "广播电视导播讯道 AI-RAG 教学知识库",
+      "category": "Knowledge Engineering / RAG",
+      "status": "知识库原型",
+      "summary": "把空间、设备、节目规范和故障排查组织成结构化教学知识底座。",
+      "image": "assets/projects/s04/s04_rag_overview.png",
+      "gallery": [
+        "assets/projects/s04/s04_rag_composition.png"
+      ],
+      "metrics": [
+        "79 条知识",
+        "20 字段 Schema",
+        "30 个测试问题"
+      ],
+      "role": "知识范围、20 字段本体、模块结构、回答边界与测试问题设计",
+      "route": "#/projects/ai-rag-teaching-kb",
+      "context": "专业知识分散在空间、设备、节目规范和实训流程中，学生难以建立完整知识结构。",
+      "workflow": [
+        "划定课程边界",
+        "拆解六类知识模块",
+        "设计 20 字段 Schema",
+        "转换为 79 条 JSON",
+        "设计系统提示词",
+        "建立 30 个测试问题"
+      ],
+      "results": [
+        "完成 46 页建模说明书。",
+        "形成 79 条知识和六类 JSON 文件。",
+        "完成系统提示词、Guardrails 与测试问题。"
+      ],
+      "guardrails": [
+        "当前为结构化教学知识库原型，尚未接入在线问答系统。",
+        "向量检索与检索准确率仍需在系统接入后测试。",
+        "设备参数与课程标准仍需教师和现场人员核验。"
+      ],
+      "tags": [
+        "Knowledge Schema",
+        "Metadata",
+        "RAG",
+        "回答边界"
+      ]
+    },
+    {
+      "id": "S05",
+      "slug": "ji-ai-content-lab",
+      "title": "吉老师的 AI 课",
+      "category": "AI Content Product",
+      "status": "持续运营",
+      "summary": "通过固定 IP、知识转译、栏目矩阵和数据复盘构建 AI 知识内容产品。",
+      "image": "assets/projects/s05/s05_ji_master.png",
+      "gallery": [],
+      "metrics": [
+        "976 次主页累计赞与收藏",
+        "29 篇早期样本",
+        "7 步内容 Workflow"
+      ],
+      "role": "账号与 IP 定位、选题、核验、知识转译、视觉包装、分发与复盘",
+      "route": "#/projects/ji-ai-content-lab",
+      "external": "https://xhslink.cn/m/6moNBaWnuii",
+      "context": "AI 概念抽象、工具选择复杂，普通用户看完内容后仍常不知道下一步如何行动。",
+      "workflow": [
+        "热点发现",
+        "事实核验",
+        "选题判断",
+        "知识转译",
+        "视觉包装",
+        "平台分发",
+        "数据复盘"
+      ],
+      "results": [
+        "当前主页累计获得 976 次赞与收藏。",
+        "早期 29 篇阶段样本形成 10,324 曝光、795 观看等复盘基线。",
+        "验证大众痛点与工具决策类内容在早期样本中表现更强。"
+      ],
+      "guardrails": [
+        "976 为当前主页累计赞与收藏，不能与 29 篇早期 Baseline 混算。",
+        "吉老师必须使用确认的真实母版并保持四条腿。"
+      ]
+    },
+    {
+      "id": "S06",
+      "slug": "media-business-practice",
+      "title": "在真实内容系统中工作",
+      "category": "Media Operations / Delivery",
+      "status": "真实业务实践",
+      "summary": "从平台短视频、专题访谈和大型直播，到演播室摄制与 40 人项目统筹。",
+      "image": "assets/projects/s06/s06_media_overview.png",
+      "gallery": [
+        "assets/projects/s06/s06_beijing_guide.png"
+      ],
+      "metrics": [
+        "100 万+单条播放",
+        "30.2 万+专题浏览",
+        "40 人项目统筹"
+      ],
+      "role": "内容制作、节目运营、项目协同与《北京体育服务指南》总制作人",
+      "route": "#/projects/media-business-practice",
+      "context": "AI 与产品能力需要建立在真实业务场景、多人协作和正式交付经验之上。",
+      "workflow": [
+        "需求理解",
+        "选题与脚本",
+        "现场执行",
+        "素材组织",
+        "后期生产",
+        "质量检查",
+        "分发或正式交付"
+      ],
+      "results": [
+        "环球网累计产出 50 件视频，代表内容单条播放 100 万+、点赞破万。",
+        "完成《中国乡土宝藏》15 部视频、《运动一起赢》专题 30.2 万+浏览、央视网 40 条视频。",
+        "统筹 40 人团队完成《北京体育服务指南》正式交付。"
+      ],
+      "guardrails": [
+        "公开使用“北京市体育局相关部门”安全口径。",
+        "不把总台农业农村、体育频道和央视网写成同一组织。"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "slug": "beijing-guoan-ugc",
+      "title": "北京国安数字球迷 UGC",
+      "image": "assets/insights/beijing_guoan_ugc.png",
+      "metrics": [
+        "42,120 原始评论",
+        "30,153 清洗评论",
+        "5,000 人工标注",
+        "Macro-F1 0.903"
+      ],
+      "methods": [
+        "赛事匹配",
+        "MacBERT",
+        "LDA",
+        "卡方检验",
+        "事件窗口"
+      ],
+      "insight": "球迷评论同时承担信息参与、支持认同和批评问责；比赛结果会放大赛后情绪分化。",
+      "value": "俱乐部社交媒体运营、舆情管理、球迷关系和内容策略。",
+      "boundary": "不公开受限原始评论，只展示汇总结果、方法和脱敏证据。"
+    },
+    {
+      "slug": "ai-teammate",
+      "title": "AI 队友 Steam UGC",
+      "image": "assets/insights/ai_teammate.png",
+      "metrics": [
+        "15,197 英文评论",
+        "1,031 最终样本",
+        "κ 0.923",
+        "300 次稳健性模拟"
+      ],
+      "methods": [
+        "人工编码",
+        "有序 Logit",
+        "Firth Logit",
+        "Fisher 检验"
+      ],
+      "insight": "玩家不只判断 AI 是否聪明，还会同时评估任务能力、关系体验和自治摩擦。",
+      "value": "AI Agent 体验、信任设计、用户控制感和产品摩擦。",
+      "boundary": "结论来自特定游戏评论样本，不直接外推到所有 AI 产品。"
+    },
+    {
+      "slug": "ai-creator",
+      "title": "小红书 AI 创作者行为",
+      "image": "assets/insights/ai_creator.png",
+      "metrics": [
+        "232 初始链接",
+        "162 最终样本",
+        "20% 二次核查",
+        "83.3% 未主动提风险"
+      ],
+      "methods": [
+        "结构化内容分析",
+        "人工编码",
+        "二次核查",
+        "协作类型分类"
+      ],
+      "insight": "创作者实践正在从单点工具辅助，向智能体协作、流程代理和可复用知识产品扩展。",
+      "value": "创作者运营、内容生态、AI 用户教育和工作流产品设计。",
+      "boundary": "公开笔记描述内容呈现，不等同于创作者全部真实工作过程。"
+    }
+  ],
+  "archive": [
+    {
+      "title": "摄影作品精选",
+      "category": "摄影 / 分类归档",
+      "english": "PHOTOGRAPHY",
+      "image": "assets/archive/photography_cover.png",
+      "description": "按网球赛事、乒乓球赛事、城市建筑、自然风景、人文纪实等主题整理摄影作品。",
+      "role": "摄影",
+      "facts": [
+        "已去除重复照片",
+        "新增照片集2作品并完成分类命名"
+      ],
+      "route": "#/archive/photography"
+    }
+  ],
+  "academic": [
+    {
+      "title": "体育专业双语实践课程助力国际传播人才培养的创新模式研究",
+      "conference": "第十五届全国体育信息科技学术大会",
+      "format": "墙报交流",
+      "authors": "湛冰、美丽、王越峰",
+      "date": "2024-10-20",
+      "image": "assets/academic/cert_01.png"
+    },
+    {
+      "title": "奥林匹克文化传播的历史与未来",
+      "conference": "第十九届全国体育新闻传播学术研讨会暨第二届奥林匹克健康传播学术交流会",
+      "format": "专题报告",
+      "authors": "王越峰、唐雨萱、湛冰",
+      "date": "2024-11-16",
+      "image": "assets/academic/cert_02.jpg"
+    },
+    {
+      "title": "文化折扣理论视域下民族传统体育国际传播困境与优化策略——基于“一带一路”沿线国家的分析",
+      "conference": "第十四届全国体育科学大会",
+      "format": "墙报交流",
+      "authors": "王越峰、杜雨萱、湛冰",
+      "date": "2025-11-09",
+      "image": "assets/academic/cert_03.jpg"
+    }
+  ],
+  "work": [
+    {
+      "title": "节目与融媒体内容制作",
+      "company": "中央广播电视总台农业农村频道、体育频道",
+      "period": "2025—2026",
+      "description": "参与大型直播、专题访谈与短视频内容制作，覆盖字幕执行、现场拍摄、素材采集和后期剪辑。",
+      "points": [
+        "《全国乡村工匠名师盛典》字幕导演助理",
+        "《中国乡土宝藏》完成15部视频",
+        "《运动一起赢》专题浏览量30.2万+"
+      ]
+    },
+    {
+      "title": "视频内容制作",
+      "company": "央视网文体教育事业群",
+      "period": "2025—2026",
+      "description": "参与体育、教育与商业合作内容的策划执行、演播室摄制、嘉宾采访、素材管理和视频剪辑。",
+      "points": [
+        "累计完成40条视频",
+        "参与《大咖陪你看》演播室多机位摄制",
+        "参与中国马术产业学院、科普圆桌、阿麦斯合作等项目"
+      ]
+    },
+    {
+      "title": "摄影剪辑实习生",
+      "company": "环球网文旅事业部",
+      "period": "2025.07—2025.10",
+      "description": "参与抖音、小红书、视频号内容矩阵的选题、脚本、拍摄与剪辑。",
+      "points": [
+        "累计产出50件视频",
+        "代表内容单条播放100万+",
+        "代表内容点赞破万"
+      ]
+    },
+    {
+      "title": "《京华体育故事》项目实践",
+      "company": "北京市体育局相关项目",
+      "period": "2026",
+      "description": "参与体育口述史与人物故事内容的资料整理、内容核实、影像策划与传播适配。",
+      "points": [
+        "围绕北京体育人物与城市体育记忆开展内容生产",
+        "承担资料核实、内容编撰与项目协同"
+      ]
+    },
+    {
+      "title": "《北京体育服务指南》总制作人",
+      "company": "北京市体育局相关项目",
+      "period": "2026",
+      "description": "统筹赛事、区域、场馆、文明观赛和在地服务等信息的编撰、核实、校对与正式交付。",
+      "points": [
+        "统筹40人专项团队",
+        "完成69页内容体系",
+        "负责任务拆分、交叉校对与版本交付"
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "title": "老年人日常活动环境促进健康行动媒体宣传",
+      "company": "万寿路街道、广安门外街道、回天地区等69个社区",
+      "period": "实践项目",
+      "description": "参与活动文案撰写、图文排版、现场宣传、影像记录和相册直播，完成从前期准备到后期传播的连续工作。",
+      "points": [
+        "服务69个社区",
+        "完成百余人活动宣传",
+        "直播相册观看人数过万"
+      ]
+    },
+    {
+      "title": "体育赛事媒体与志愿服务",
+      "company": "世界人形机器人运动会、中国网球公开赛、国际滑联短道速滑世界杯、北京亦庄半程马拉松暨人形机器人半程马拉松",
+      "period": "2023—2026",
+      "description": "参与体育赛事的现场拍摄、媒体服务、志愿保障、摄影沟工作与裁判服务。",
+      "points": [
+        "2025世界人形机器人运动会：现场拍摄与媒体服务",
+        "2023中国网球公开赛：赛事媒体与摄影服务",
+        "2024中国网球公开赛：摄影沟工作",
+        "2023—2024国际滑联短道速滑世界杯（北京站）：志愿与媒体服务",
+        "2026北京亦庄半程马拉松暨人形机器人半程马拉松：机器人裁判",
+        "体育赛事媒体与志愿服务累计380小时"
+      ]
+    },
+    {
+      "title": "校园宣传与媒体工作",
+      "company": "首都体育学院团委宣传部、首都体育学院校园媒体指导中心、首都体育学院管理与传播学院新闻部",
+      "period": "在校期间",
+      "description": "承担公众号选题策划、图文排版、成品审核、校园活动拍摄、宣传统筹和团队管理等工作。",
+      "points": [
+        "担任首都体育学院校园媒体指导中心主任",
+        "担任首都体育学院管理与传播学院新闻部部长",
+        "累计发布原创推送230篇，总阅读量20万+（）"
+      ]
+    }
+  ],
+  "works": [
+    {
+      "id": "W01",
+      "page": 3,
+      "title": "《运动一起赢》专题访谈拍摄",
+      "category": "专题访谈 / CCTV-5",
+      "role": "拍摄 / 剪辑",
+      "platform": "央视新闻",
+      "url": "https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=1150209014114538600&toc_style_id=feeds_default&track_id=33B6F619-F091-4A9D-8545-ED3E9F0F2F48_787141429591&share_to=wechat",
+      "cover": "assets/works/covers/W01.png",
+      "qr": "assets/works/qr/W01.png",
+      "description": "围绕体医融合与主动健康议题完成专题访谈画面拍摄和后期剪辑。",
+      "seriesCount": ""
+    },
+    {
+      "id": "W02",
+      "page": 4,
+      "title": "全国乡村工匠名师盛典",
+      "category": "大型直播 / CMG",
+      "role": "字幕导演助理",
+      "platform": "CCTV-17",
+      "url": "https://tv.cctv.com/2025/10/30/VIDETdeFPUR7Foxb5eybYNqL251030.shtml?spm=C55953877151.P6jz8iicGNuM.0.0",
+      "cover": "assets/works/covers/W02.png",
+      "qr": "assets/works/qr/W02.png",
+      "description": "负责字幕文稿校对、时间轴对齐与直播现场执行协调。",
+      "seriesCount": ""
+    },
+    {
+      "id": "W03",
+      "page": 5,
+      "title": "《大咖陪你看》",
+      "category": "大型直播 / 冬奥",
+      "role": "摄影摄像 / 采访 / 素材采集 / 后期",
+      "platform": "央视网 / 奥林匹克频道",
+      "url": "https://www.olympicchannelchina.cn/programme/dkpnk/index.shtml",
+      "cover": "assets/works/covers/W03.png",
+      "qr": "assets/works/qr/W03.png",
+      "description": "参与演播室多机位拍摄、嘉宾访谈、现场花絮和高光素材制作。",
+      "seriesCount": ""
+    },
+    {
+      "id": "W04",
+      "page": 6,
+      "title": "《苏翊鸣的健康防护观》",
+      "category": "商业宣传片",
+      "role": "摄影摄像",
+      "platform": "央视网",
+      "url": "https://sports.cctv.com/2026/02/11/VIDEnRrmyqUJ9T7M7gtrdrRN260211.shtml",
+      "cover": "assets/works/covers/W04.png",
+      "qr": "assets/works/qr/W04.png",
+      "description": "以冰雪运动与健康防护为切口完成商业合作内容的摄影摄像。",
+      "seriesCount": ""
+    },
+    {
+      "id": "W05",
+      "page": 7,
+      "title": "西北题材剧情短片",
+      "category": "剧情电影 / 短片",
+      "role": "导演 / 编剧 / 拍摄 / 剪辑",
+      "platform": "抖音",
+      "url": "https://v.douyin.com/cpkW8CEXZfw/",
+      "cover": "assets/works/covers/W05.png",
+      "qr": "assets/works/qr/W05.png",
+      "description": "围绕西北地域文化与时代记忆完成剧本、拍摄和后期全流程创作。",
+      "seriesCount": ""
+    },
+    {
+      "id": "W06",
+      "page": 8,
+      "title": "体育纪录片｜杨秀丽：走下领奖台之后",
+      "category": "体育纪录片",
+      "role": "导演 / 编剧 / 拍摄 / 剪辑",
+      "platform": "抖音",
+      "url": "https://v.douyin.com/Z_Tj5fmJVZk/",
+      "cover": "assets/works/covers/W06.png",
+      "qr": "assets/works/qr/W06.png",
+      "description": "记录奥运冠军退役后在教学、公益、裁判培训和文化传播中的生活轨迹。",
+      "seriesCount": ""
+    },
+    {
+      "id": "W07",
+      "page": 9,
+      "title": "《身体里的山水醒了》",
+      "category": "舞蹈影像",
+      "role": "导演 / 拍摄 / 剪辑",
+      "platform": "舞蹈中国 / 微信",
+      "url": "https://mp.weixin.qq.com/s/FduGs0q75I66fjeSRwMLaQ",
+      "cover": "assets/works/covers/W07.png",
+      "qr": "assets/works/qr/W07.png",
+      "description": "以中国古典舞、当代情绪和空间对话构建舞蹈影像叙事。",
+      "seriesCount": ""
+    },
+    {
+      "id": "W08",
+      "page": 10,
+      "title": "《燃是韶华，无畏青春》",
+      "category": "宣传片",
+      "role": "宣传片制作",
+      "platform": "微信",
+      "url": "https://mp.weixin.qq.com/s/4N56JuT6QM59ooNxBXVIjA?scene=1&click_id=34",
+      "cover": "assets/works/covers/W08.png",
+      "qr": "assets/works/qr/W08.png",
+      "description": "为2024届人才培养成果暨毕业汇报演出制作主题宣传片。",
+      "seriesCount": ""
+    },
+    {
+      "id": "W09",
+      "page": 11,
+      "title": "《暂停一下》",
+      "category": "公益广告片",
+      "role": "项目负责人 / 视频创作",
+      "platform": "抖音",
+      "url": "https://v.douyin.com/naQACbz-0m0/",
+      "cover": "assets/works/covers/W09.png",
+      "qr": "assets/works/qr/W09.png",
+      "description": "聚焦快节奏生活中的心理压力，倡导慢下来并关照真实情绪。",
+      "seriesCount": ""
+    },
+    {
+      "id": "W10",
+      "page": 12,
+      "title": "冠军榜样系列微纪录片",
+      "category": "微纪录片 / 体育传播",
+      "role": "项目负责人 / 导演 / 拍摄 / 剪辑",
+      "platform": "微信公众号",
+      "url": "https://mp.weixin.qq.com/s/H-YAvHUnFCzcYJ3nYoTGww",
+      "cover": "assets/works/covers/W10.png",
+      "qr": "assets/works/qr/W10.png",
+      "description": "系列入口，共4部体育榜样短片，围绕运动员赛场内外的成长、坚守与传承。",
+      "seriesCount": 4
+    }
+  ],
+  "photos": [
+    {
+      "id": "P01",
+      "title": "蓄势待发",
+      "category": "网球赛事",
+      "description": "中国网球公开赛赛场上，运动员在击球前完成完整的侧身准备，呈现力量与专注。",
+      "image": "assets/photography/photo_01.jpg",
+      "sourceName": "photo_01.jpg",
+      "width": 2200,
+      "height": 1466,
+      "ratio": 1.5007
+    },
+    {
+      "id": "P02",
+      "title": "腾空发球",
+      "category": "网球赛事",
+      "description": "高速连拍定格发球瞬间，突出动作延展与身体爆发力。",
+      "image": "assets/photography/photo_02.jpg",
+      "sourceName": "photo_03.jpg",
+      "width": 1466,
+      "height": 2200,
+      "ratio": 0.6664
+    },
+    {
+      "id": "P03",
+      "title": "反手抽击",
+      "category": "网球赛事",
+      "description": "从近距离机位捕捉击球动作，突出竞技对抗中的张力。",
+      "image": "assets/photography/photo_03.jpg",
+      "sourceName": "photo_05.jpg",
+      "width": 2200,
+      "height": 1466,
+      "ratio": 1.5007
+    },
+    {
+      "id": "P04",
+      "title": "胜利呐喊",
+      "category": "乒乓球赛事",
+      "description": "比赛结束后的情绪瞬间，人物表情、球拍与现场背景共同强化了竞技体育的感染力。",
+      "image": "assets/photography/photo_33.jpg",
+      "sourceName": "乒乓球.jpg",
+      "width": 2048,
+      "height": 1365,
+      "ratio": 1.5004
+    },
+    {
+      "id": "P05",
+      "title": "快攻回拍",
+      "category": "乒乓球赛事",
+      "description": "聚焦运动员上台抢攻的瞬间，画面节奏紧凑、人物表情鲜明。",
+      "image": "assets/photography/photo_04.jpg",
+      "sourceName": "photo_07.jpg",
+      "width": 2200,
+      "height": 1466,
+      "ratio": 1.5007
+    },
+    {
+      "id": "P06",
+      "title": "对攻之间",
+      "category": "乒乓球赛事",
+      "description": "双人对抗同框，既保留赛场关系，也强化临场感。",
+      "image": "assets/photography/photo_05.jpg",
+      "sourceName": "photo_08.jpg",
+      "width": 1466,
+      "height": 2200,
+      "ratio": 0.6664
+    },
+    {
+      "id": "P07",
+      "title": "发球前一秒",
+      "category": "网球赛事",
+      "description": "运动员准备发球的静止瞬间，体现比赛节奏中的短暂凝神。",
+      "image": "assets/photography/photo_06.jpg",
+      "sourceName": "photo_15.jpg",
+      "width": 2200,
+      "height": 1466,
+      "ratio": 1.5007
+    },
+    {
+      "id": "P08",
+      "title": "落点判断",
+      "category": "网球赛事",
+      "description": "利用中近景呈现选手身体重心与挥拍预判。",
+      "image": "assets/photography/photo_07.jpg",
+      "sourceName": "photo_18.jpg",
+      "width": 2200,
+      "height": 1466,
+      "ratio": 1.5007
+    },
+    {
+      "id": "P09",
+      "title": "树下的夏天",
+      "category": "人文纪实",
+      "description": "人物置于喷泉与树影之间，画面轻松而有生活气息。",
+      "image": "assets/photography/photo_08.jpg",
+      "sourceName": "photo_19.jpg",
+      "width": 1466,
+      "height": 2200,
+      "ratio": 0.6664
+    },
+    {
+      "id": "P10",
+      "title": "城市天际线",
+      "category": "城市建筑",
+      "description": "以湖岸与现代高楼构成远近层次，呈现城市空间的开阔感。",
+      "image": "assets/photography/photo_09.jpg",
+      "sourceName": "new_01.jpg",
+      "width": 1080,
+      "height": 1621,
+      "ratio": 0.6663
+    },
+    {
+      "id": "P11",
+      "title": "亭阁立影",
+      "category": "古建园林",
+      "description": "以居中构图记录古建立面，强调建筑线条与色彩秩序。",
+      "image": "assets/photography/photo_10.jpg",
+      "sourceName": "new_02.jpg",
+      "width": 1080,
+      "height": 1622,
+      "ratio": 0.6658
+    },
+    {
+      "id": "P12",
+      "title": "湖面白羽",
+      "category": "湖畔飞鸟",
+      "description": "白天鹅与水面留白形成安静画面，突出自然环境中的轻盈感。",
+      "image": "assets/photography/photo_11.jpg",
+      "sourceName": "new_03.jpg",
+      "width": 1008,
+      "height": 1514,
+      "ratio": 0.6658
+    },
+    {
+      "id": "P13",
+      "title": "白塔与蓝天",
+      "category": "古建园林",
+      "description": "白塔在纯净天空衬托下更显挺拔，画面简洁明快。",
+      "image": "assets/photography/photo_12.jpg",
+      "sourceName": "new_05.jpg",
+      "width": 1620,
+      "height": 1080,
+      "ratio": 1.5
+    },
+    {
+      "id": "P14",
+      "title": "山城远眺",
+      "category": "城市风景",
+      "description": "以前景水域、中景树林和远处山城形成多层空间。",
+      "image": "assets/photography/photo_13.jpg",
+      "sourceName": "new_07.jpg",
+      "width": 1620,
+      "height": 1080,
+      "ratio": 1.5
+    },
+    {
+      "id": "P15",
+      "title": "蓝色天使",
+      "category": "城市街头",
+      "description": "街头墙绘与人物形象成为画面主体，具有鲜明的视觉装饰感。",
+      "image": "assets/photography/photo_14.jpg",
+      "sourceName": "new_08.jpg",
+      "width": 1080,
+      "height": 1439,
+      "ratio": 0.7505
+    },
+    {
+      "id": "P16",
+      "title": "冬日湖心",
+      "category": "古建园林",
+      "description": "远景亭台与湖面共同构成冷色调的冬季景观。",
+      "image": "assets/photography/photo_15.jpg",
+      "sourceName": "new_12.jpg",
+      "width": 1620,
+      "height": 1080,
+      "ratio": 1.5
+    },
+    {
+      "id": "P17",
+      "title": "节日花环",
+      "category": "夜景与节庆",
+      "description": "以节庆装饰物为主体，色彩饱满，适合表现城市公共空间氛围。",
+      "image": "assets/photography/photo_16.jpg",
+      "sourceName": "new_14.jpg",
+      "width": 1080,
+      "height": 1672,
+      "ratio": 0.6459
+    },
+    {
+      "id": "P18",
+      "title": "圣诞之夜",
+      "category": "夜景与节庆",
+      "description": "彩灯与建筑立面共同构成节庆夜景，具有较强的视觉冲击。",
+      "image": "assets/photography/photo_17.jpg",
+      "sourceName": "new_15.jpg",
+      "width": 1080,
+      "height": 1620,
+      "ratio": 0.6667
+    },
+    {
+      "id": "P19",
+      "title": "山谷层峦",
+      "category": "山地风景",
+      "description": "通过层层递进的山体与暗部细节，展现山地景观的纵深。",
+      "image": "assets/photography/photo_18.jpg",
+      "sourceName": "new_17.jpg",
+      "width": 1620,
+      "height": 1080,
+      "ratio": 1.5
+    },
+    {
+      "id": "P20",
+      "title": "水上独行",
+      "category": "湖畔飞鸟",
+      "description": "鸭子在蓝色水面中形成简洁主体，画面清晰而安静。",
+      "image": "assets/photography/photo_19.jpg",
+      "sourceName": "new_20.jpg",
+      "width": 1462,
+      "height": 975,
+      "ratio": 1.4995
+    },
+    {
+      "id": "P21",
+      "title": "白塔与飞鸟",
+      "category": "城市建筑",
+      "description": "低角度构图使建筑更具挺拔感，飞鸟增强了画面生动性。",
+      "image": "assets/photography/photo_20.jpg",
+      "sourceName": "new_22.jpg",
+      "width": 1080,
+      "height": 1622,
+      "ratio": 0.6658
+    },
+    {
+      "id": "P22",
+      "title": "花影与电视塔",
+      "category": "城市风景",
+      "description": "利用花枝作为前景，形成城市地标的层次化观察视角。",
+      "image": "assets/photography/photo_21.jpg",
+      "sourceName": "new_23.jpg",
+      "width": 1080,
+      "height": 1620,
+      "ratio": 0.6667
+    },
+    {
+      "id": "P23",
+      "title": "树荫长椅",
+      "category": "人文纪实",
+      "description": "以树荫和长椅形成安静公共空间，体现日常环境的松弛感。",
+      "image": "assets/photography/photo_22.jpg",
+      "sourceName": "new_24.jpg",
+      "width": 1080,
+      "height": 1620,
+      "ratio": 0.6667
+    },
+    {
+      "id": "P24",
+      "title": "湖面落日",
+      "category": "城市风景",
+      "description": "夕阳沿湖面铺开，暖色反光营造出平静而开阔的傍晚气氛。",
+      "image": "assets/photography/photo_23.jpg",
+      "sourceName": "new_26.jpg",
+      "width": 4524,
+      "height": 1522,
+      "ratio": 2.9724
+    },
+    {
+      "id": "P25",
+      "title": "水上倒影",
+      "category": "城市风景",
+      "description": "建筑轮廓与倒影共同构图，画面简洁、安静。",
+      "image": "assets/photography/photo_24.jpg",
+      "sourceName": "new_27.jpg",
+      "width": 1080,
+      "height": 1620,
+      "ratio": 0.6667
+    },
+    {
+      "id": "P26",
+      "title": "芦苇轻摇",
+      "category": "自然风景",
+      "description": "竖幅画面突出芦苇的生长姿态，视觉节奏轻盈。",
+      "image": "assets/photography/photo_25.jpg",
+      "sourceName": "new_28.jpg",
+      "width": 1080,
+      "height": 1920,
+      "ratio": 0.5625
+    },
+    {
+      "id": "P27",
+      "title": "尖顶教堂",
+      "category": "城市建筑",
+      "description": "以仰拍方式突出教堂垂直线条，画面具有空间延伸感。",
+      "image": "assets/photography/photo_26.jpg",
+      "sourceName": "new_30.jpg",
+      "width": 1080,
+      "height": 1924,
+      "ratio": 0.5613
+    },
+    {
+      "id": "P28",
+      "title": "绿荫之下",
+      "category": "自然风景",
+      "description": "密集树冠构成天然框景，光影变化丰富。",
+      "image": "assets/photography/photo_27.jpg",
+      "sourceName": "new_31.jpg",
+      "width": 1080,
+      "height": 1620,
+      "ratio": 0.6667
+    },
+    {
+      "id": "P29",
+      "title": "雨后倒影",
+      "category": "人文纪实",
+      "description": "借助地面积水形成上下反转的视觉效果，增强画面趣味。",
+      "image": "assets/photography/photo_28.jpg",
+      "sourceName": "new_32.jpg",
+      "width": 1280,
+      "height": 915,
+      "ratio": 1.3989
+    },
+    {
+      "id": "P30",
+      "title": "湖面与白塔",
+      "category": "城市风景",
+      "description": "湖面游船、白塔与树线共同构成具有北京气质的城市景观。",
+      "image": "assets/photography/photo_29.jpg",
+      "sourceName": "new_35.jpg",
+      "width": 1620,
+      "height": 1080,
+      "ratio": 1.5
+    },
+    {
+      "id": "P31",
+      "title": "林间行走",
+      "category": "人文纪实",
+      "description": "人物置于大面积绿色环境中，形成清新而自然的叙事画面。",
+      "image": "assets/photography/photo_30.jpg",
+      "sourceName": "new_36.jpg",
+      "width": 1620,
+      "height": 1080,
+      "ratio": 1.5
+    },
+    {
+      "id": "P32",
+      "title": "秋山长卷",
+      "category": "山地风景",
+      "description": "横向全景记录山脊与沟壑变化，色彩层次丰富。",
+      "image": "assets/photography/photo_31.jpg",
+      "sourceName": "new_39.jpg",
+      "width": 25354,
+      "height": 5685,
+      "ratio": 4.4598
+    },
+    {
+      "id": "P33",
+      "title": "山路盘旋",
+      "category": "山地风景",
+      "description": "将蜿蜒栈道纳入构图，增强景观的纵深与叙事性。",
+      "image": "assets/photography/photo_32.jpg",
+      "sourceName": "new_42.jpg",
+      "width": 4672,
+      "height": 7008,
+      "ratio": 0.6667
+    }
+  ],
+  "honorCertificates": [
+    {
+      "id": "H07",
+      "title": "第三届全国大学生职业规划大赛北京市赛金奖",
+      "image": "assets/honors/certificates/certificate_07.jpg",
+      "sourceName": "微信图片_20260722221545_4990_109.jpg",
+      "rank": 1,
+      "category": "竞赛获奖"
+    },
+    {
+      "id": "H04",
+      "title": "2025“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛北京市赛英语组短视频赛项铜奖",
+      "image": "assets/honors/certificates/certificate_04.jpg",
+      "sourceName": "微信图片_20260722221542_4987_109.png",
+      "rank": 2,
+      "category": "竞赛获奖"
+    },
+    {
+      "id": "H17",
+      "title": "第十八届上海大学生电视节·第七届视频广告大赛优秀奖｜《暂停一下》",
+      "image": "assets/honors/certificates/certificate_17.jpg",
+      "sourceName": "微信图片_20260722221559_5003_109.jpg",
+      "rank": 3,
+      "category": "竞赛获奖"
+    },
+    {
+      "id": "H20",
+      "title": "第十四届全国体育科学大会墙报交流论文｜《文化折扣理论视域下民族传统体育国际传播困境与优化策略——基于“一带一路”沿线国家的分析》",
+      "image": "assets/honors/certificates/certificate_20.jpg",
+      "sourceName": "微信图片_20260722221603_5006_109.jpg",
+      "rank": 4,
+      "category": "学术成果"
+    },
+    {
+      "id": "H03",
+      "title": "第十九届全国体育新闻传播学术研讨会暨第二届奥林匹克健康传播学术交流会专题报告｜《奥林匹克文化传播的历史与未来》",
+      "image": "assets/honors/certificates/certificate_03.jpg",
+      "sourceName": "微信图片_20260722221540_4985_109.jpg",
+      "rank": 5,
+      "category": "学术成果"
+    },
+    {
+      "id": "H01",
+      "title": "第十五届全国体育信息科技学术大会墙报交流论文｜《体育专业双语实践课程助力国际传播人才培养的创新模式研究》",
+      "image": "assets/honors/certificates/certificate_01.jpg",
+      "sourceName": "图片.png",
+      "rank": 6,
+      "category": "学术成果"
+    },
+    {
+      "id": "H18",
+      "title": "首都体育学院科研论文大赛本科生组一等奖",
+      "image": "assets/honors/certificates/certificate_18.jpg",
+      "sourceName": "微信图片_20260722221601_5004_109.jpg",
+      "rank": 7,
+      "category": "学术成果"
+    },
+    {
+      "id": "H22",
+      "title": "第七届“外教社杯”全国高校学生跨文化能力大赛北京市赛中国学生组三等奖",
+      "image": "assets/honors/certificates/certificate_22.jpg",
+      "sourceName": "微信图片_20260722221605_5008_109.jpg",
+      "rank": 8,
+      "category": "竞赛获奖"
+    },
+    {
+      "id": "H15",
+      "title": "2025“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛校赛短视频赛项金奖",
+      "image": "assets/honors/certificates/certificate_15.jpg",
+      "sourceName": "微信图片_20260722221558_5001_109.jpg",
+      "rank": 9,
+      "category": "竞赛获奖"
+    },
+    {
+      "id": "H21",
+      "title": "第三届全国大学生职业规划大赛首都体育学院校赛金奖",
+      "image": "assets/honors/certificates/certificate_21.jpg",
+      "sourceName": "微信图片_20260722221604_5007_109.jpg",
+      "rank": 10,
+      "category": "竞赛获奖"
+    },
+    {
+      "id": "H26",
+      "title": "第二届管理与传播学院职业规划大赛就业赛道一等奖",
+      "image": "assets/honors/certificates/certificate_26.jpg",
+      "sourceName": "微信图片_20260722221610_5012_109.jpg",
+      "rank": 11,
+      "category": "竞赛获奖"
+    },
+    {
+      "id": "H14",
+      "title": "首都体育学院第十八届大学生心理健康教育宣传月“心影流光”心理短视频展播比赛一等奖｜《迟来的勇气》",
+      "image": "assets/honors/certificates/certificate_14.jpg",
+      "sourceName": "微信图片_20260722221556_5000_109.jpg",
+      "rank": 12,
+      "category": "竞赛获奖"
+    },
+    {
+      "id": "H46",
+      "title": "管理与传播学院2025年专业技能挑战赛短视频创作赛道一等奖",
+      "image": "assets/honors/certificates/certificate_46.jpg",
+      "sourceName": "微信图片_20260722222349_5034_109.jpg",
+      "rank": 13,
+      "category": "竞赛获奖"
+    },
+    {
+      "id": "H45",
+      "title": "管理与传播学院2025年专业技能挑战赛写作赛道三等奖",
+      "image": "assets/honors/certificates/certificate_45.jpg",
+      "sourceName": "微信图片_20260722222347_5033_109.jpg",
+      "rank": 14,
+      "category": "竞赛获奖"
+    },
+    {
+      "id": "H10",
+      "title": "首都体育学院第十八届大学生心理健康教育宣传月心理成长演讲比赛三等奖",
+      "image": "assets/honors/certificates/certificate_10.jpg",
+      "sourceName": "微信图片_20260722221552_4996_109.jpg",
+      "rank": 15,
+      "category": "竞赛获奖"
+    },
+    {
+      "id": "H11",
+      "title": "2024—2025学年首都体育学院校级团组织中期述职“优秀部门负责人”",
+      "image": "assets/honors/certificates/certificate_11.jpg",
+      "sourceName": "微信图片_20260722221553_4997_109.jpg",
+      "rank": 16,
+      "category": "校园荣誉"
+    },
+    {
+      "id": "H12",
+      "title": "2024—2025学年首都体育学院校级团组织终期述职“优秀部门负责人”",
+      "image": "assets/honors/certificates/certificate_12.jpg",
+      "sourceName": "微信图片_20260722221554_4998_109.jpg",
+      "rank": 17,
+      "category": "校园荣誉"
+    },
+    {
+      "id": "H13",
+      "title": "2024—2025学年第一学期管理与传播学院学生会“优秀部门负责人”",
+      "image": "assets/honors/certificates/certificate_13.jpg",
+      "sourceName": "微信图片_20260722221555_4999_109.jpg",
+      "rank": 18,
+      "category": "校园荣誉"
+    },
+    {
+      "id": "H29",
+      "title": "2024—2025学年首都体育学院优秀共青团员",
+      "image": "assets/honors/certificates/certificate_29.jpg",
+      "sourceName": "微信图片_20260722221613_5015_109.jpg",
+      "rank": 19,
+      "category": "校园荣誉"
+    },
+    {
+      "id": "H30",
+      "title": "2023—2024学年首都体育学院优秀团干部",
+      "image": "assets/honors/certificates/certificate_30.jpg",
+      "sourceName": "微信图片_20260722221614_5016_109.jpg",
+      "rank": 20,
+      "category": "校园荣誉"
+    },
+    {
+      "id": "H28",
+      "title": "2024—2025学年首都体育学院“校园公益之星”",
+      "image": "assets/honors/certificates/certificate_28.jpg",
+      "sourceName": "微信图片_20260722221612_5014_109.jpg",
+      "rank": 21,
+      "category": "校园荣誉"
+    },
+    {
+      "id": "H23",
+      "title": "“我的寒假红色印记”原创作品征集活动优秀奖｜《传承红色文化，用好红色基因》",
+      "image": "assets/honors/certificates/certificate_23.jpg",
+      "sourceName": "微信图片_20260722221606_5009_109.jpg",
+      "rank": 22,
+      "category": "竞赛获奖"
+    },
+    {
+      "id": "H24",
+      "title": "首都体育学院“主”绽芳华、“持”光逐梦主持人大赛优秀奖",
+      "image": "assets/honors/certificates/certificate_24.jpg",
+      "sourceName": "微信图片_20260722221607_5010_109.jpg",
+      "rank": 23,
+      "category": "竞赛获奖"
+    },
+    {
+      "id": "H25",
+      "title": "首都体育学院“主”我风采、“持”聘舞台主持人大赛优秀奖",
+      "image": "assets/honors/certificates/certificate_25.jpg",
+      "sourceName": "微信图片_20260722221608_5011_109.jpg",
+      "rank": 24,
+      "category": "竞赛获奖"
+    },
+    {
+      "id": "H05",
+      "title": "全国大学生体育英语翻译大赛晋级证书",
+      "image": "assets/honors/certificates/certificate_05.jpg",
+      "sourceName": "微信图片_20260722221543_4988_109.png",
+      "rank": 25,
+      "category": "学术成果"
+    },
+    {
+      "id": "H06",
+      "title": "全国大学生体育英语翻译大赛参赛证明",
+      "image": "assets/honors/certificates/certificate_06.jpg",
+      "sourceName": "微信图片_20260722221544_4989_109.png",
+      "rank": 26,
+      "category": "学术成果"
+    },
+    {
+      "id": "H02",
+      "title": "中国陶行知研究会体育运动专业委员会柔道公益课堂志愿者证书",
+      "image": "assets/honors/certificates/certificate_02.jpg",
+      "sourceName": "屏幕截图 2026-07-22 232832.png",
+      "rank": 27,
+      "category": "实践证明"
+    },
+    {
+      "id": "H16",
+      "title": "2026北京亦庄半程马拉松暨人形机器人半程马拉松裁判证书",
+      "image": "assets/honors/certificates/certificate_16.jpg",
+      "sourceName": "微信图片_20260722221559_5002_109.jpg",
+      "rank": 28,
+      "category": "实践证明"
+    },
+    {
+      "id": "H27",
+      "title": "2023—2024国际滑联短道速滑世界杯（北京站）志愿服务证书",
+      "image": "assets/honors/certificates/certificate_27.jpg",
+      "sourceName": "微信图片_20260722221610_5013_109.jpg",
+      "rank": 29,
+      "category": "实践证明"
+    },
+    {
+      "id": "H31",
+      "title": "2023—2024国际滑联短道速滑世界杯（北京站）组委会工作证",
+      "image": "assets/honors/certificates/certificate_31.jpg",
+      "sourceName": "微信图片_20260722221615_5017_109.jpg",
+      "rank": 30,
+      "category": "实践证明"
+    },
+    {
+      "id": "H33",
+      "title": "第十四届全国体育科学大会参会代表证",
+      "image": "assets/honors/certificates/certificate_33.jpg",
+      "sourceName": "微信图片_20260722221617_5019_109.jpg",
+      "rank": 31,
+      "category": "学术成果"
+    },
+    {
+      "id": "H38",
+      "title": "第二届中国体育运动与健康大会志愿者证书",
+      "image": "assets/honors/certificates/certificate_38.jpg",
+      "sourceName": "微信图片_20260722221624_5024_109.jpg",
+      "rank": 32,
+      "category": "实践证明"
+    },
+    {
+      "id": "H32",
+      "title": "全国体育院校外语教学研究会年会参会证",
+      "image": "assets/honors/certificates/certificate_32.jpg",
+      "sourceName": "微信图片_20260722221616_5018_109.jpg",
+      "rank": 33,
+      "category": "学术成果"
+    },
+    {
+      "id": "H34",
+      "title": "北京市2024年体育专业考试工作人员证",
+      "image": "assets/honors/certificates/certificate_34.jpg",
+      "sourceName": "微信图片_20260722221618_5020_109.jpg",
+      "rank": 34,
+      "category": "实践证明"
+    },
+    {
+      "id": "H35",
+      "title": "北京亦庄半程马拉松暨人形机器人半程马拉松测试赛裁判证书",
+      "image": "assets/honors/certificates/certificate_35.jpg",
+      "sourceName": "微信图片_20260722221619_5021_109.jpg",
+      "rank": 35,
+      "category": "实践证明"
+    },
+    {
+      "id": "H36",
+      "title": "2025中国乡村工匠名师盛典工作证",
+      "image": "assets/honors/certificates/certificate_36.jpg",
+      "sourceName": "微信图片_20260722221622_5022_109.jpg",
+      "rank": 36,
+      "category": "实践证明"
+    },
+    {
+      "id": "H37",
+      "title": "首都体育学院团委、学生会、研究生会工作证",
+      "image": "assets/honors/certificates/certificate_37.jpg",
+      "sourceName": "微信图片_20260722221623_5023_109.jpg",
+      "rank": 37,
+      "category": "实践证明"
+    },
+    {
+      "id": "H39",
+      "title": "北京文化论坛2024工作证",
+      "image": "assets/honors/certificates/certificate_39.jpg",
+      "sourceName": "微信图片_20260722221625_5025_109.jpg",
+      "rank": 38,
+      "category": "实践证明"
+    },
+    {
+      "id": "H40",
+      "title": "2024中国网球公开赛摄影工作证",
+      "image": "assets/honors/certificates/certificate_40.jpg",
+      "sourceName": "微信图片_20260722221626_5026_109.jpg",
+      "rank": 39,
+      "category": "实践证明"
+    },
+    {
+      "id": "H41",
+      "title": "北京亦庄半程马拉松暨人形机器人半程马拉松机器人项目裁判证书",
+      "image": "assets/honors/certificates/certificate_41.jpg",
+      "sourceName": "微信图片_20260722221627_5027_109.jpg",
+      "rank": 40,
+      "category": "实践证明"
+    },
+    {
+      "id": "H42",
+      "title": "首都体育学院第十四次学生代表大会代表证",
+      "image": "assets/honors/certificates/certificate_42.jpg",
+      "sourceName": "微信图片_20260722221627_5028_109.jpg",
+      "rank": 41,
+      "category": "实践证明"
+    },
+    {
+      "id": "H09",
+      "title": "首都体育学院团委宣传部干事聘书",
+      "image": "assets/honors/certificates/certificate_09.jpg",
+      "sourceName": "微信图片_20260722221550_4995_109.jpg",
+      "category": "实践证明",
+      "rank": 42
+    },
+    {
+      "id": "H43",
+      "title": "首都体育学院大学生记者团广播台记者聘书",
+      "image": "assets/honors/certificates/certificate_43.jpg",
+      "sourceName": "微信图片_20260722221628_5029_109.jpg",
+      "rank": 43,
+      "category": "实践证明"
+    },
+    {
+      "id": "H44",
+      "title": "首都体育学院大学生记者团2023—2024学年度优秀团员",
+      "image": "assets/honors/certificates/certificate_44.jpg",
+      "sourceName": "微信图片_20260722221629_5030_109.jpg",
+      "rank": 44,
+      "category": "校园荣誉"
+    },
+    {
+      "id": "H08",
+      "title": "首都体育学院50米蛙泳项目丙组第三名",
+      "image": "assets/honors/certificates/certificate_08.jpg",
+      "sourceName": "微信图片_20260722221549_4994_109.jpg",
+      "rank": 45,
+      "category": "竞赛获奖"
+    },
+    {
+      "id": "H19",
+      "title": "朝阳区AI网球系列普及赛纪念奖",
+      "image": "assets/honors/certificates/certificate_19.jpg",
+      "sourceName": "微信图片_20260722221602_5005_109.jpg",
+      "rank": 46,
+      "category": "竞赛获奖"
+    }
+  ],
+  "featuredHonors": [
+    "全国大学生职业规划大赛北京赛区金奖",
+    "“挑战杯”首都大学生创业计划竞赛北京市三等奖",
+    "2025“外研社·国才杯”北京赛区英语组短视频赛项铜奖",
+    "第18届上海大学生电视节·第七届视频广告大赛优秀奖"
+  ]
+}
