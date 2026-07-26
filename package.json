@@ -1,9 +1,9 @@
 {
   "name": "wangyuefeng-ai-portfolio",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "private": true,
   "type": "module",
-  "description": "王越峰 AI 作品集长期维护源码：个人形象首屏、真实项目、研究与作品档案。",
+  "description": "王越峰作品集长期维护源码：内容运营、产品实践、数字传播研究、真实项目与视觉作品。",
   "scripts": {
     "dev": "node scripts/dev.mjs",
     "build": "node scripts/build.mjs",
