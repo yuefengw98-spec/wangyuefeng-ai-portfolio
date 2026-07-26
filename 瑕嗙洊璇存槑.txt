@@ -1,0 +1,13 @@
+王越峰作品集 V19 分享系统升级
+
+1. 将本压缩包解压后的全部内容复制到本地 GitHub 仓库根目录。
+2. 出现同名文件提示时，选择“替换目标中的文件”。
+3. GitHub Desktop：
+   Summary：V19 share system
+   Commit to main
+   Push origin
+4. Cloudflare 将自动部署。
+
+分享时请使用正式地址：
+https://wangyuefeng-ai-portfolio.pages.dev/
+不要再复制带随机部署编号或 /#/ 的地址。

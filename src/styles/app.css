@@ -637,3 +637,31 @@
   .hero-sub{font-size:12px;max-width:185px}
   .hero .actions{grid-template-columns:1fr}
 }
+
+
+/* V19 share system */
+.btn-share{border-color:rgba(139,92,246,.42);background:linear-gradient(135deg,rgba(139,92,246,.12),rgba(34,211,238,.06));color:#e8e1ff}
+.btn-share:hover{border-color:rgba(168,139,250,.8);box-shadow:0 12px 32px rgba(124,58,237,.18)}
+.mobile-menu-actions{display:grid;grid-template-columns:1fr;gap:9px}
+.mobile-share-link,.mobile-resume-link{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:50px;padding:0 16px;border-radius:15px;font-weight:700}
+.mobile-share-link{border:1px solid rgba(139,92,246,.35);background:linear-gradient(135deg,rgba(139,92,246,.14),rgba(34,211,238,.05));color:#eee9ff}
+.share-panel{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(320px,.82fr);gap:28px;align-items:center}
+.share-preview{border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 24px 70px rgba(0,0,0,.35)}
+.share-preview img{display:block;width:100%;height:auto}
+.share-panel-copy h2{font-size:32px;line-height:1.25;margin:15px 0 12px}
+.share-panel-copy p{color:var(--muted);line-height:1.8}
+.share-panel-copy code{color:#c4b5fd;background:rgba(139,92,246,.12);padding:2px 6px;border-radius:6px}
+.share-clean-url{margin:20px 0;padding:15px 16px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025)}
+.share-clean-url span{display:block;font-size:11px;color:#8d96a9;margin-bottom:5px;letter-spacing:.08em}
+.share-clean-url strong{display:block;font-size:14px;overflow-wrap:anywhere;color:#e9e8f1}
+.share-option-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.share-option-grid .btn:last-child{grid-column:1/-1}
+.share-toast{position:fixed;left:50%;bottom:32px;z-index:9999;transform:translate(-50%,18px);padding:12px 18px;border:1px solid rgba(167,139,250,.5);border-radius:999px;background:rgba(10,12,22,.94);color:#f5f3ff;box-shadow:0 18px 48px rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:.24s ease}
+.share-toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:760px){
+  .share-panel{grid-template-columns:1fr;gap:18px}
+  .share-panel-copy h2{font-size:24px}
+  .share-option-grid{grid-template-columns:1fr}
+  .share-option-grid .btn:last-child{grid-column:auto}
+  .share-toast{bottom:calc(88px + env(safe-area-inset-bottom));white-space:nowrap}
+}
