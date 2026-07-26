@@ -1,13 +1,10 @@
-王越峰作品集 V19 分享系统升级
+V20 微信图片分享修复
 
-1. 将本压缩包解压后的全部内容复制到本地 GitHub 仓库根目录。
-2. 出现同名文件提示时，选择“替换目标中的文件”。
-3. GitHub Desktop：
-   Summary：V19 share system
+1. 解压本压缩包。
+2. 将 src 和 docs 文件夹复制到本地 wangyuefeng-ai-portfolio 仓库根目录。
+3. 选择“替换目标中的文件”。
+4. GitHub Desktop：
+   Summary：V20 share poster image
    Commit to main
    Push origin
-4. Cloudflare 将自动部署。
-
-分享时请使用正式地址：
-https://wangyuefeng-ai-portfolio.pages.dev/
-不要再复制带随机部署编号或 /#/ 的地址。
+5. Cloudflare 自动部署后，网站“分享作品集”按钮将优先发送图片海报，不再把网址作为主分享内容。
