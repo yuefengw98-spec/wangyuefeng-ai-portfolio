@@ -760,3 +760,20 @@
   .campus-media-list li span{width:36px;height:36px;border-radius:12px}
   .campus-media-list li strong{font-size:14px;line-height:1.75}
 }
+
+
+/* 2026-07-26 final layout polish */
+.experience-card-wide{grid-column:span 2;max-width:none}
+.experience-card-feature{grid-column:span 2;max-width:min(860px,100%)}
+.campus-media-card-photo{overflow:hidden;background:linear-gradient(145deg,rgba(18,21,33,.98),rgba(8,12,20,.98))}
+.campus-media-card-visual{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0b1020}
+.campus-media-card-visual img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;filter:saturate(.96) contrast(1.02)}
+.campus-media-card-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,10,16,.02),rgba(8,10,16,.14) 42%,rgba(8,10,16,.84))}
+.campus-media-card-count{position:absolute;left:22px;bottom:18px;z-index:2;display:flex;align-items:flex-end;gap:12px}
+.campus-media-card-count strong{font-size:74px;line-height:.9;font-weight:800;background:linear-gradient(135deg,#a78bfa,#f0abfc,#67e8f9);-webkit-background-clip:text;color:transparent;letter-spacing:-.07em}
+.campus-media-card-count span{padding:8px 12px;border-radius:999px;background:rgba(8,10,16,.55);border:1px solid rgba(196,181,253,.28);backdrop-filter:blur(10px);color:#efe9ff;font-size:12px;letter-spacing:.08em}
+.campus-media-card-photo .card-body{padding-top:18px}
+.archive-home-grid .campus-media-card-photo .card-body p{max-width:42ch}
+.archive-grid.archive-single{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:960px){.experience-card-wide,.experience-card-feature{grid-column:auto;max-width:none}}
+@media(max-width:620px){.campus-media-card-count{left:14px;bottom:12px;gap:8px}.campus-media-card-count strong{font-size:56px}.campus-media-card-count span{font-size:11px;padding:7px 10px}.archive-grid.archive-single{grid-template-columns:1fr}}
