@@ -676,3 +676,29 @@
   .hero-portrait img{object-position:center 36%}
   .hero-content{padding-top:126px}
 }
+
+
+/* =========================================================
+   FINAL precise hierarchy/layout correction
+   ========================================================= */
+.about-grid-final{grid-template-columns:minmax(0,.98fr) minmax(520px,1.02fr);gap:clamp(42px,5vw,78px);align-items:start}
+.about-left{min-width:0}
+.about-tags-final{justify-content:flex-start;margin:34px 0 0;gap:9px}
+.about-cap-grid{align-self:start}
+.about-cap-grid .cap-card{min-height:230px;display:flex;flex-direction:column;align-items:flex-start}
+.about-cap-grid .cap-card p{margin-top:12px}
+.section-head-final h2{font-size:clamp(42px,5.3vw,68px);margin:18px 0 12px;letter-spacing:-.035em}
+.section-head-final p{font-size:clamp(16px,1.5vw,20px);margin:0;color:#9ba3b4}
+.section-head-final .section-label{font-size:11px;letter-spacing:.12em}
+@media(max-width:960px){
+  .about-grid-final{grid-template-columns:1fr;gap:30px}
+  .about-tags-final{justify-content:flex-start}
+  .about-cap-grid{display:grid;grid-template-columns:1fr 1fr;overflow:visible;margin:0;padding:0}
+}
+@media(max-width:620px){
+  .about-cap-grid{grid-template-columns:1fr;gap:12px}
+  .about-cap-grid .cap-card{min-height:auto}
+  .section-head-final h2{font-size:34px;line-height:1.12}
+  .section-head-final p{font-size:14px;line-height:1.75}
+  .about-tags-final{display:flex;flex-wrap:wrap;overflow:visible;margin:25px 0 0;padding:0;gap:8px}
+}
