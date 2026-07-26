@@ -9,3 +9,9 @@
 
 /assets/share/*
   Cache-Control: public, max-age=31536000, immutable
+
+/share-card-20260726/*
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/assets/share/portfolio-share-thumb-20260726.jpg
+  Cache-Control: public, max-age=300
