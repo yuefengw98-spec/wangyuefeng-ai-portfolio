@@ -1,0 +1,10 @@
+本次仅修复：手机端首页首屏顶部留白过大。
+已调整 hero 区块移动端样式：
+- min-height: 92svh -> auto
+- padding-top: 116px -> 36px
+- padding-bottom: 52px -> 46px
+
+如果你是源码仓库部署：
+1. 用 app.css.src 覆盖 src/styles/app.css
+2. 如需直接静态覆盖，也可用 app.css.dist 覆盖 dist/assets/app.css
+3. 提交并 push 到 GitHub
