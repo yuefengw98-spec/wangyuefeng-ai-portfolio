@@ -819,3 +819,35 @@
   .campus-media-card-count{margin-top:16px}
   .campus-media-card-count strong{font-size:56px}
 }
+
+/* 2026-07-26 typography unification for four archive cards */
+.archive-unified-card .campus-media-card-top h3{
+  margin:0 0 10px;
+  font-family:Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  font-size:clamp(26px,3vw,34px);
+  font-weight:800;
+  line-height:1.12;
+  letter-spacing:-.03em;
+  color:#fff;
+}
+.archive-unified-card .campus-media-card-kicker{
+  font-family:Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  font-weight:700;
+}
+.archive-unified-card .card-body h3{
+  font-family:Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  font-size:22px;
+  font-weight:800;
+  line-height:1.35;
+  letter-spacing:-.02em;
+}
+.archive-unified-card .campus-media-card-top{max-width:min(62%,460px)}
+@media(max-width:760px){
+  .archive-unified-card .campus-media-card-top{max-width:min(78%,100%)}
+  .archive-unified-card .campus-media-card-top h3{font-size:24px}
+  .archive-unified-card .card-body h3{font-size:20px}
+}
+@media(max-width:620px){
+  .archive-unified-card .campus-media-card-top{max-width:100%}
+  .archive-unified-card .campus-media-card-top h3{font-size:22px;max-width:13ch}
+}
