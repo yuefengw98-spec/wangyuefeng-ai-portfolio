@@ -1,8 +1,2 @@
-王越峰作品集 V21 微信链接卡片覆盖包
-
-1. 解压本压缩包。
-2. 将解压后看到的 index.html、site.webmanifest、src、public、docs 全部复制到 GitHub 本地仓库根目录。
-3. 仓库根目录就是能直接看到 package.json 的那一层。
-4. 出现同名文件时选择“替换目标中的文件”。
-5. GitHub Desktop：Summary 填 V21 WeChat link card；Commit to main；Push origin。
-6. Cloudflare 自动部署后，在网站点击“分享作品集”，发送的地址会使用 /share/ 专用分享入口。
+本修复只改一个问题：手机端首页文字被错误下推 126px，导致上方大面积留白。
+将本压缩包内 src 文件夹覆盖到仓库根目录，选择替换，然后 Commit / Push。

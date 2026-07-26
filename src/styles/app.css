@@ -395,7 +395,7 @@
   .mobile-resume-link{display:flex;min-height:54px;margin-top:24px;padding:0 18px;border:1px solid rgba(139,92,246,.36);border-radius:999px;background:rgba(139,92,246,.11);box-shadow:none;font-size:14px}
 
   /* Editorial hero: no dashboard, no fake app widgets */
-  .hero{min-height:92svh;display:flex;align-items:flex-end;padding:116px var(--mobile-pad) 52px;text-align:left}
+  .hero{min-height:auto;display:block;padding:36px var(--mobile-pad) 46px;text-align:left}
   .hero-inner{width:100%;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible}
   .hero-inner:before,.hero-inner:after,.mobile-hero-profile,.mobile-quick-grid{display:none!important}
   .hero .eyebrow{display:inline-flex}
@@ -674,7 +674,7 @@
 @media (max-width: 620px){
   .hero-portrait{top:6px;right:2px;width:118px}
   .hero-portrait img{object-position:center 36%}
-  .hero-content{padding-top:126px}
+  .hero-content{padding-top:0}
 }
 
 
@@ -701,4 +701,9 @@
   .section-head-final h2{font-size:34px;line-height:1.12}
   .section-head-final p{font-size:14px;line-height:1.75}
   .about-tags-final{display:flex;flex-wrap:wrap;overflow:visible;margin:25px 0 0;padding:0;gap:8px}
+}
+
+/* FINAL HOTFIX: remove excessive mobile top gap */
+@media(max-width:620px){
+  .hero-content{padding-top:0!important}
 }
