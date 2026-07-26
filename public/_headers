@@ -1,5 +1,11 @@
 /index.html
   Cache-Control: no-cache
 
+/share/*
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/assets/share/portfolio-share-thumb-v21.jpg
+  Cache-Control: public, max-age=300
+
 /assets/share/*
   Cache-Control: public, max-age=31536000, immutable

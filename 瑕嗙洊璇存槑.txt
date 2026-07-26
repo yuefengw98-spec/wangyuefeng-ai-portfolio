@@ -1,10 +1,8 @@
-V20 微信图片分享修复
+王越峰作品集 V21 微信链接卡片覆盖包
 
 1. 解压本压缩包。
-2. 将 src 和 docs 文件夹复制到本地 wangyuefeng-ai-portfolio 仓库根目录。
-3. 选择“替换目标中的文件”。
-4. GitHub Desktop：
-   Summary：V20 share poster image
-   Commit to main
-   Push origin
-5. Cloudflare 自动部署后，网站“分享作品集”按钮将优先发送图片海报，不再把网址作为主分享内容。
+2. 将解压后看到的 index.html、site.webmanifest、src、public、docs 全部复制到 GitHub 本地仓库根目录。
+3. 仓库根目录就是能直接看到 package.json 的那一层。
+4. 出现同名文件时选择“替换目标中的文件”。
+5. GitHub Desktop：Summary 填 V21 WeChat link card；Commit to main；Push origin。
+6. Cloudflare 自动部署后，在网站点击“分享作品集”，发送的地址会使用 /share/ 专用分享入口。
