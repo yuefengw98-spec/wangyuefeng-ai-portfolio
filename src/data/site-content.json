@@ -1,4 +1,15 @@
 {
+  "profile": {
+    "name": "王越峰",
+    "eyebrow": "AI NATIVE CONTENT & PRODUCT",
+    "headline": "AI内容、产品与真实业务",
+    "highlight": "作品集",
+    "summary": "涵盖内容策划、工作流设计、产品原型、数据研究与项目交付。",
+    "quote": "相信相信的力量",
+    "portrait": "assets/profile/wang-yuefeng-portrait.webp",
+    "avatar": "assets/profile/wang-yuefeng-avatar.webp",
+    "portraitAlt": "王越峰个人形象照"
+  },
   "projects": [
     {
       "id": "S01",
