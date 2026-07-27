@@ -312,16 +312,16 @@
   ],
   "archive": [
     {
-      "title": "摄影作品精选",
-      "category": "摄影 / 分类归档",
+      "title": "赛事与纪实摄影",
+      "category": "摄影作品专题",
       "english": "PHOTOGRAPHY",
       "image": "assets/archive/photography_cover.png",
-      "description": "按网球赛事、乒乓球赛事、人物纪实、城市建筑与自然文旅五类主题，完整展示68张摄影作品。",
+      "description": "体育赛事、人文纪实、城市文旅实拍作品合集",
       "role": "摄影",
       "facts": [
-        "68张作品全量更新",
-        "原图比例展示与双端自适应排版",
-        "点击缩略图可查看原生原图"
+        "61张精选摄影作品",
+        "原生比例展示",
+        "双端错落网格"
       ],
       "route": "#/archive/photography"
     }
