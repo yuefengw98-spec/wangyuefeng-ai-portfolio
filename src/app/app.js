@@ -64,21 +64,24 @@ function renderVideoLive(){
   initReveal();
 }
 function renderNewMediaDesign(){
-  const layoutImages=Array.from({length:9},(_,i)=>`assets/archive/new-media/layout_${String(i+1).padStart(2,'0')}.webp`);
-  const posterImages=Array.from({length:11},(_,i)=>`assets/archive/new-media/poster_${String(i+1).padStart(2,'0')}.webp`);
-  const series=[
-    {title:'公众号排版设计',images:layoutImages},
-    {title:'校园安全主题科普海报系列',images:posterImages}
-  ];
-  app.innerHTML=`<div class="page topic-page">${pageHero('NEW MEDIA GRAPHIC DESIGN','新媒体图文与海报创作','')}<div class="case-wrap topic-page-wrap">${series.map(s=>`<section class="series-section reveal"><h2>${s.title}</h2><div class="series-gallery new-media-series">${s.images.map(src=>`<figure class="series-image-card"><img src="${src}" alt="${s.title}" loading="lazy"></figure>`).join('')}</div></section>`).join('')}</div></div>`;
+  const layoutImages=[86,89,87,90,88,91].map(n=>`assets/archive/new-media/layout_${n}.webp`);
+  const posterImages=Array.from({length:11},(_,i)=>`assets/archive/new-media/poster_${95+i}.webp`);
+  app.innerHTML=`<div class="page topic-page">${pageHero('NEW MEDIA GRAPHIC DESIGN','新媒体图文与海报创作','')}<div class="case-wrap topic-page-wrap"><section class="series-section reveal"><h2>公众号排版设计</h2><div class="series-gallery new-media-layout-series">${layoutImages.map(src=>`<figure class="series-image-card"><img src="${src}" alt="公众号排版设计" loading="lazy"></figure>`).join('')}</div></section><section class="series-section series-section-divided reveal"><h2>校园安全主题科普海报系列</h2><div class="new-media-poster-series">${posterImages.map(src=>`<figure class="series-image-card"><img src="${src}" alt="校园安全主题科普海报系列" loading="lazy"></figure>`).join('')}</div></section></div></div>`;
   initReveal();
 }
 function renderAigcDesign(){
-  const series=[
-    {title:'气韵东方·舞愈三部曲 概念视觉设计',images:Array.from({length:3},(_,i)=>`assets/archive/aigc/dance_${String(i+1).padStart(2,'0')}.webp`)},
-    {title:'霜元四象限｜冰雪主题原创IP视觉体系',images:Array.from({length:3},(_,i)=>`assets/archive/aigc/frost_${String(i+1).padStart(2,'0')}.webp`)}
+  const dance=[
+    'assets/archive/aigc/dance_01.webp',
+    'assets/archive/aigc/dance_02.webp',
+    'assets/archive/aigc/dance_03.webp'
   ];
-  app.innerHTML=`<div class="page topic-page">${pageHero('AIGC CREATIVE CONCEPT DESIGN','AIGC概念设计与IP视觉开发','')}<div class="case-wrap topic-page-wrap">${series.map(s=>`<section class="series-section reveal"><h2>${s.title}</h2><div class="series-gallery aigc-series">${s.images.map(src=>`<figure class="series-image-card"><img src="${src}" alt="${s.title}" loading="lazy"></figure>`).join('')}</div></section>`).join('')}</div></div>`;
+  const frost=[
+    'assets/archive/aigc/frost_03.webp',
+    'assets/archive/aigc/frost_01.webp',
+    'assets/archive/aigc/frost_02.webp'
+  ];
+  const gallery=(images,title)=>`<div class="aigc-board-grid">${images.map((src,i)=>`<figure class="series-image-card${i===0?' is-wide':''}"><img src="${src}" alt="${title}" loading="lazy"></figure>`).join('')}</div>`;
+  app.innerHTML=`<div class="page topic-page">${pageHero('AIGC CREATIVE CONCEPT DESIGN','AIGC概念设计与IP视觉开发','')}<div class="case-wrap topic-page-wrap"><section class="series-section reveal"><h2>气韵东方·舞愈三部曲 概念视觉设计</h2>${gallery(dance,'气韵东方·舞愈三部曲 概念视觉设计')}</section><section class="series-section series-section-divided reveal"><h2>霜元四象限｜冰雪主题原创IP视觉体系</h2>${gallery(frost,'霜元四象限｜冰雪主题原创IP视觉体系')}</section></div></div>`;
   initReveal();
 }
 function initSeriesMasonry(){

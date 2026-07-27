@@ -1177,3 +1177,36 @@ body.photo-viewer-open{overflow:hidden}
 @media(max-width:460px){
   .aigc-series{column-count:1}
 }
+
+/* Final topic-page layout: native-ratio two-column masonry and clean series display */
+.topic-page-wrap{max-width:1240px}
+.series-section{margin-bottom:72px}
+.series-section:last-child{margin-bottom:0}
+.series-section-divided{padding-top:72px;border-top:1px solid var(--line)}
+.series-section>h2{margin:0 0 24px;padding:0;border:0;font-size:clamp(28px,3.4vw,46px);line-height:1.16;letter-spacing:-.04em}
+.series-image-card{margin:0;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#0a0e16;break-inside:avoid;-webkit-column-break-inside:avoid}
+.series-image-card img{display:block;width:100%;height:auto;object-fit:contain;background:#0a0e16}
+.new-media-layout-series{column-count:2;column-gap:18px}
+.new-media-layout-series .series-image-card{display:inline-block;width:100%;margin:0 0 18px;vertical-align:top}
+.new-media-poster-series{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:start}
+.aigc-board-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.aigc-board-grid .series-image-card.is-wide{grid-column:1/-1}
+@media(max-width:900px){
+  .new-media-poster-series{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .aigc-board-grid{gap:12px}
+}
+@media(max-width:700px){
+  .series-section{margin-bottom:52px}
+  .series-section-divided{padding-top:52px}
+  .series-section>h2{font-size:26px;margin-bottom:18px}
+  .new-media-layout-series{column-count:2;column-gap:10px}
+  .new-media-layout-series .series-image-card{margin-bottom:10px}
+  .new-media-poster-series{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .aigc-board-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .series-image-card{border-radius:14px}
+}
+@media(max-width:420px){
+  .new-media-layout-series{column-gap:8px}
+  .new-media-layout-series .series-image-card{margin-bottom:8px}
+  .new-media-poster-series,.aigc-board-grid{gap:8px}
+}
