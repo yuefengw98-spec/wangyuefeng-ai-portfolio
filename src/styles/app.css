@@ -968,3 +968,48 @@ body.photo-viewer-open{overflow:hidden}
   .photo-masonry-caption{padding:8px}
   .photo-masonry-caption strong{font-size:11px}
 }
+
+/* Campus media works and original video series */
+.campus-media-wrap{display:grid;gap:88px}
+.campus-media-section{display:grid;gap:28px}
+.campus-media-section-head small,.campus-series-intro small{display:block;margin-bottom:10px;color:var(--cyan);font-size:12px;font-weight:750;letter-spacing:.14em}
+.campus-media-section-head h2,.campus-series-intro h2{margin:0;color:var(--text);font-size:clamp(30px,4vw,52px);line-height:1.12;letter-spacing:-.04em}
+.campus-media-section-head p{margin:10px 0 0;color:#c4b5fd;font-size:15px;font-weight:650}
+.campus-article-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.campus-article-card{position:relative;display:grid;grid-template-columns:52px 1fr;gap:12px 18px;align-items:start;min-height:152px;padding:24px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(17,21,29,.98),rgba(9,13,20,.98));color:var(--text);text-decoration:none;transition:.28s;overflow:hidden}
+.campus-article-card:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,var(--violet),var(--fuchsia),var(--cyan));opacity:.58}
+.campus-article-card:hover{transform:translateY(-3px);border-color:rgba(139,92,246,.56);box-shadow:0 20px 44px rgba(0,0,0,.24),0 0 26px rgba(139,92,246,.09)}
+.campus-article-card>span{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;border:1px solid rgba(167,139,250,.28);background:rgba(139,92,246,.12);color:#c4b5fd;font-size:12px;font-weight:750;letter-spacing:.08em}
+.campus-article-card h3{grid-column:2;margin:0;font-size:18px;line-height:1.62;font-weight:680;letter-spacing:-.015em}
+.campus-article-card b{grid-column:2;margin-top:auto;color:#a78bfa;font-size:13px;font-weight:700}
+.campus-video-section{padding-top:8px}
+.campus-series-intro{padding:32px;border:1px solid rgba(139,92,246,.32);border-radius:24px;background:radial-gradient(circle at 82% 18%,rgba(103,232,249,.08),transparent 28%),linear-gradient(145deg,rgba(30,22,50,.94),rgba(10,15,24,.98))}
+.campus-series-intro strong{display:block;margin-top:18px;color:#fff;font-size:19px;line-height:1.5}
+.campus-series-intro p{max-width:800px;margin:12px 0 0;color:var(--muted);font-size:15px;line-height:1.8}
+.campus-video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.campus-video-card{overflow:hidden;border:1px solid var(--line);border-radius:20px;background:linear-gradient(150deg,rgba(17,21,29,.98),rgba(9,13,20,.98));transition:.28s}
+.campus-video-card:hover{transform:translateY(-3px);border-color:rgba(139,92,246,.56);box-shadow:0 18px 42px rgba(0,0,0,.24),0 0 24px rgba(139,92,246,.09)}
+.campus-video-cover{display:block;aspect-ratio:16/9;overflow:hidden;background:#0a0e16}
+.campus-video-cover img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.campus-video-card:hover .campus-video-cover img{transform:scale(1.025)}
+.campus-video-body{display:flex;flex-direction:column;min-height:220px;padding:20px}
+.campus-video-body small{color:#67e8f9;font-size:11px;font-weight:700;line-height:1.55;letter-spacing:.04em}
+.campus-video-body h3{margin:12px 0 18px;font-size:18px;line-height:1.55;letter-spacing:-.015em}
+.campus-video-body a{margin-top:auto;color:#c4b5fd;font-size:13px;font-weight:700;text-decoration:none}
+@media(max-width:980px){
+  .campus-video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .campus-media-wrap{gap:58px}
+  .campus-media-section{gap:20px}
+  .campus-article-grid{grid-template-columns:1fr;gap:12px}
+  .campus-article-card{min-height:132px;padding:20px;grid-template-columns:44px 1fr;gap:10px 14px;border-radius:18px}
+  .campus-article-card>span{width:36px;height:36px;border-radius:12px}
+  .campus-article-card h3{font-size:16px;line-height:1.55}
+  .campus-series-intro{padding:24px 20px;border-radius:20px}
+  .campus-series-intro strong{font-size:17px}
+  .campus-series-intro p{font-size:14px;line-height:1.72}
+  .campus-video-grid{grid-template-columns:1fr;gap:14px}
+  .campus-video-body{min-height:auto;padding:18px}
+  .campus-video-body h3{font-size:17px;margin-bottom:20px}
+}

@@ -316,10 +316,10 @@
       "category": "摄影 / 分类归档",
       "english": "PHOTOGRAPHY",
       "image": "assets/archive/photography_cover.png",
-      "description": "按网球赛事、乒乓球赛事、人物纪实、城市建筑与自然文旅五类主题，完整展示71张摄影作品。",
+      "description": "按网球赛事、乒乓球赛事、人物纪实、城市建筑与自然文旅五类主题，完整展示68张摄影作品。",
       "role": "摄影",
       "facts": [
-        "71张作品全量更新",
+        "68张作品全量更新",
         "原图比例展示与双端自适应排版",
         "点击缩略图可查看原生原图"
       ],
@@ -739,30 +739,6 @@
       "ratio": 0.6667
     },
     {
-      "id": "P14",
-      "title": "全场调度",
-      "category": "网球赛事",
-      "description": "聚焦中国网球公开赛等赛场现场，记录运动员动作、力量、移动与比赛节奏。",
-      "image": "assets/photography/full/photo_014.jpg",
-      "thumb": "assets/photography/thumb/photo_014.webp",
-      "sourceName": "体育摄影.jpg",
-      "width": 1280,
-      "height": 1920,
-      "ratio": 0.6667
-    },
-    {
-      "id": "P15",
-      "title": "比赛节奏",
-      "category": "网球赛事",
-      "description": "聚焦中国网球公开赛等赛场现场，记录运动员动作、力量、移动与比赛节奏。",
-      "image": "assets/photography/full/photo_015.jpg",
-      "thumb": "assets/photography/thumb/photo_015.webp",
-      "sourceName": "体育摄影1.jpg",
-      "width": 1920,
-      "height": 1280,
-      "ratio": 1.5
-    },
-    {
       "id": "P16",
       "title": "赛间时刻",
       "category": "网球赛事",
@@ -770,18 +746,6 @@
       "image": "assets/photography/full/photo_016.jpg",
       "thumb": "assets/photography/thumb/photo_016.webp",
       "sourceName": "体育摄影2.jpg",
-      "width": 1920,
-      "height": 1280,
-      "ratio": 1.5
-    },
-    {
-      "id": "P17",
-      "title": "旋身回球",
-      "category": "网球赛事",
-      "description": "聚焦中国网球公开赛等赛场现场，记录运动员动作、力量、移动与比赛节奏。",
-      "image": "assets/photography/full/photo_017.jpg",
-      "thumb": "assets/photography/thumb/photo_017.webp",
-      "sourceName": "体育摄影3.jpg",
       "width": 1920,
       "height": 1280,
       "ratio": 1.5
@@ -1826,23 +1790,102 @@
       ]
     }
   ],
-  "campusMediaWorks": [
-    "《齐心协力，关键制胜！首体管传女篮34∶25战胜北大新传女篮，拿下季军》",
-    "《“记忆留夏，逐梦远航”——管理与传播学院2024届毕业生毕业晚会暨颁奖典礼》",
-    "《“传承之光不熄，精神之火永存”——管理与传播学院2024届毕业赛圆满完成》",
-    "《下一段路，我们一起去征服星辰大海》",
-    "《管理与传播学院第四次学生代表大会顺利召开》",
-    "《满“新”欢喜，如约而至》",
-    "《2024管理与传播学院足球迎新赛圆满结束！》",
-    "《2024管理与传播学院篮球迎新赛完美收官！》",
-    "《云程发轫，踵事增华｜管理与传播学院2024级迎新晚会圆满落幕》",
-    "《管理与传播学院2024级本科新生入学教育圆满完成》",
-    "《管理与传播学院成功举办2024年学生科研论文大赛总结会暨学科竞赛颁奖大会》",
-    "《学术讲座｜探索体育记者的魅力之旅》",
-    "《第二十八届“首体院杯”篮球赛管传篮球队圆满收官！》",
-    "《管理与传播学院学生座谈会顺利举行》",
-    "《融媒时代的新闻传播：从理论创新到实践提升》",
-    "《我院本科生闪耀第十九届全国体育新闻传播学术研讨会与首届数字体育大会，启航学术新篇章》",
-    "《管理与传播学院职业规划大赛圆满结束！》"
+  "campusMediaArticles": [
+    {
+      "title": "招新进行时 “委”以重任｜团委宣传部——声量由你，宣之所往",
+      "url": "https://mp.weixin.qq.com/s/kgbX15NrQMhMZILj-lFjMQ"
+    },
+    {
+      "title": "首都体育学院开展2024—2025学年春季学期校级团组织第三期负责人学习会",
+      "url": "https://mp.weixin.qq.com/s/m2A6lDTK6Xm62d4FrlTFoQ"
+    },
+    {
+      "title": "交通篇｜开学基础，交通就不基础",
+      "url": "https://mp.weixin.qq.com/s/AXhdNc1YGKMem9EVh3cjiQ"
+    },
+    {
+      "title": "你好，团代会｜燃青春之火，赴青春盛会！",
+      "url": "https://mp.weixin.qq.com/s/sFWRGB4ADxwdqNzuEc8LKg"
+    },
+    {
+      "title": "【实践育人】上井冈，得胜利｜我校“星火燃魂·行跃井冈”实践团参加全国大学生暑期社会实践专项行动",
+      "url": "https://mp.weixin.qq.com/s/PpQ_wmZ4G3-n-yWwq4I32g"
+    },
+    {
+      "title": "凝心聚力，共绘社团新篇｜首都体育学院2025年度社长大会顺利召开",
+      "url": "https://mp.weixin.qq.com/s/d9tuLX8chlggrcWB-EV1ow"
+    },
+    {
+      "title": "特邀名师传绳技，首体花跳绳社技能再上新台阶｜记首都体育学院花样跳绳社团专项指导活动",
+      "url": "https://mp.weixin.qq.com/s/E7ca3whz9PvBpIGkZh89kQ"
+    },
+    {
+      "title": "夯实基层团务基础，激发组织引领活力｜首都体育学院2025级新生团干部专题培训顺利举办",
+      "url": "https://mp.weixin.qq.com/s/1LZpMNjwXHcTFuA4wvNq7A"
+    },
+    {
+      "title": "首都体育学院2025—2026学年校级团学组织全体见面会暨校团委书记讲团课",
+      "url": "https://mp.weixin.qq.com/s/xfULdanfBMm_gDzwcKom9w"
+    },
+    {
+      "title": "勇敢追梦，你必光芒万丈！",
+      "url": "https://mp.weixin.qq.com/s/-_3vhygKOoB0nzaoIT5LHA"
+    }
+  ],
+  "campusMediaVideos": [
+    {
+      "title": "三大社团，三种热爱！首体院青年邀你解锁多元青春！",
+      "episode": "《令人心动 deCUPES—社团篇》",
+      "url": "https://mp.weixin.qq.com/s/VCvTPh4zyXkxeew_lEe5pw",
+      "image": "assets/campus-media/cupes_01.webp"
+    },
+    {
+      "title": "指尖筑梦，竞耀青春——首体院电竞实训室邀你来看！",
+      "episode": "《令人心动 deCUPES—电竞实训室篇》",
+      "url": "https://mp.weixin.qq.com/s/bK3puvOqAe572vmcmXi96w",
+      "image": "assets/campus-media/cupes_02.webp"
+    },
+    {
+      "title": "光影交织，镜头聚焦——首体院超高清演播中心邀你探秘！",
+      "episode": "《令人心动 deCUPES—超高清演播中心篇》",
+      "url": "https://mp.weixin.qq.com/s/vkEqchxMPkX0vxkpFXz-eQ",
+      "image": "assets/campus-media/cupes_03.webp"
+    },
+    {
+      "title": "首迎瑞气，体纳鸿福——首体院新年祝福等你签收！",
+      "episode": "《令人心动 deCUPES—新年祝福篇》",
+      "url": "https://mp.weixin.qq.com/s/7pU4Li9cVvb_mra-lh7IiA",
+      "image": "assets/campus-media/cupes_04.webp"
+    },
+    {
+      "title": "羽动青春，球击未来——首体院羽毛球馆邀你挥洒激情！",
+      "episode": "《令人心动 deCUPES—羽毛球馆篇》",
+      "url": "https://mp.weixin.qq.com/s/ZpjXCK7JdKLa4j91EZs4nw",
+      "image": "assets/campus-media/cupes_05.webp"
+    },
+    {
+      "title": "冰刃流光，舞韵飞扬——首体院气膜滑冰馆邀你体验！",
+      "episode": "《令人心动 deCUPES—气膜滑冰馆篇》",
+      "url": "https://mp.weixin.qq.com/s/iXY8e6OozoYigXtBsKY6kw",
+      "image": "assets/campus-media/cupes_06.webp"
+    },
+    {
+      "title": "金弧破空，舞步如风——首体院网球馆邀你体验！",
+      "episode": "《令人心动 deCUPES—网球馆篇》",
+      "url": "https://mp.weixin.qq.com/s/jcGeK1Zl-rCLGfAFxU9NWg",
+      "image": "assets/campus-media/cupes_07.webp"
+    },
+    {
+      "title": "热血灌篮，青春主场——首体院篮球馆等你来战！",
+      "episode": "《令人心动 deCUPES—篮球馆篇》",
+      "url": "https://mp.weixin.qq.com/s/d2HvikJgC8GMnX_s0TPBYw",
+      "image": "assets/campus-media/cupes_08.webp"
+    },
+    {
+      "title": "一招一式，尽显英雄本色——首体院武术馆邀你来看！",
+      "episode": "《令人心动 deCUPES—武术馆篇》",
+      "url": "https://mp.weixin.qq.com/s/AbU6bOD6JkB_YbH8nGjCbg",
+      "image": "assets/campus-media/cupes_09.webp"
+    }
   ]
 }
