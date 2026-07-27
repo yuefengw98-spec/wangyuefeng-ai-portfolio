@@ -1,0 +1,10 @@
+本次摄影图库因原图体积较大，已拆分为 5 个下载包。
+
+请按顺序操作：
+1. 先删除仓库里的 public\assets\photography 文件夹。
+2. 解压 photo_gallery_base.zip，将里面全部内容复制到仓库根目录。
+3. 依次解压 photo_gallery_full_01.zip 至 photo_gallery_full_04.zip；每个包都复制到仓库根目录。
+4. 最终仓库中应存在：
+   public\assets\photography\thumb（缩略图）
+   public\assets\photography\full（71张原图）
+5. GitHub Desktop 提交并 Push origin。
