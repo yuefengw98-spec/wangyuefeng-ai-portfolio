@@ -312,19 +312,6 @@
   ],
   "archive": [
     {
-      "title": "校园融媒体代表性署名作品",
-      "category": "署名文章 / 校园融媒体",
-      "english": "SIGNED CAMPUS MEDIA WORKS",
-      "image": "assets/archive/campus_media_cover.jpg",
-      "description": "团委宣传部兼青年媒体指导中心主任、新闻部部长期间的代表性署名文章。",
-      "role": "署名作品整理",
-      "facts": [
-        "17 篇代表性文章",
-        "校园融媒体署名归档"
-      ],
-      "route": "#/archive/campus-media"
-    },
-    {
       "title": "摄影作品精选",
       "category": "摄影 / 分类归档",
       "english": "PHOTOGRAPHY",
