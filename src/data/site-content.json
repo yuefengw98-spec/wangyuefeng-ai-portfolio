@@ -1,14 +1,18 @@
 {
   "profile": {
     "name": "王越峰",
-    "eyebrow": "CONTENT · PRODUCT · RESEARCH",
+    "eyebrow": "JOURNALISM × AI · CONTENT · PRODUCT",
     "headline": "王越峰",
-    "role": "AI内容运营 · 产品实践 · 数字传播研究",
-    "summary": "从问题识别、任务拆解，到内容生产与数据验证，探索人工智能驱动下的内容与传播工作流。",
+    "role": "新闻学专业 · AI内容与产品实践 · 数字传播研究",
+    "summary": "以新闻学训练理解内容、受众与公共传播，以 AI 工作流提升内容生产、研究分析与项目交付效率。",
     "quote": "相信相信的力量",
     "portrait": "assets/profile/wang-yuefeng-portrait-20260729-v2.webp",
     "avatar": "assets/profile/wang-yuefeng-avatar-20260729-v2.webp",
-    "portraitAlt": "王越峰个人形象照"
+    "portraitAlt": "王越峰个人形象照",
+    "identityTags": [
+      "新闻学专业",
+      "AI内容与产品实践"
+    ]
   },
   "projects": [
     {

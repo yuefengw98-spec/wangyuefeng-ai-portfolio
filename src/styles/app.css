@@ -1123,3 +1123,18 @@ img.image-load-error{min-height:120px;background:linear-gradient(145deg,#11151d,
   .series-section>h2{font-size:22px}
   .new-media-poster-series{gap:8px}
 }
+
+
+/* 2026-07-29 homepage identity: Journalism × AI */
+.hero-identity-tags{display:flex;flex-wrap:wrap;gap:9px;margin:15px 0 0}
+.hero-identity-tags span{display:inline-flex;align-items:center;min-height:32px;padding:6px 12px;border-radius:999px;border:1px solid rgba(103,232,249,.28);background:linear-gradient(135deg,rgba(34,211,238,.11),rgba(139,92,246,.12));color:#e7f8ff;font-size:12px;font-weight:700;letter-spacing:.045em;box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}
+.hero-identity-tags span:first-child{border-color:rgba(167,139,250,.38);color:#ddd3ff;background:linear-gradient(135deg,rgba(139,92,246,.17),rgba(217,70,239,.07))}
+@media(max-width:620px){
+  .hero-identity-tags{position:relative;z-index:1;gap:6px;margin:10px 0 0;padding-right:122px}
+  .hero-identity-tags span{min-height:26px;padding:4px 8px;font-size:9px;letter-spacing:.03em}
+  .hero-intro{min-height:178px}
+}
+@media(max-width:370px){
+  .hero-identity-tags{padding-right:108px}
+  .hero-intro{min-height:172px}
+}
