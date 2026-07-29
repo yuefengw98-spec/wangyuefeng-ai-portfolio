@@ -1,8 +1,7 @@
-修复内容：
-1. 修复“校园融媒体作品与栏目”卡片点击无响应。
-2. 恢复缺失的校园融媒体、学术成果、冠军榜样专题渲染函数。
-3. 为全站所有 data-route 入口增加统一事件委托，整张卡片均可点击。
-4. 支持键盘 Enter/空格打开卡片。
-5. 保留移动端汉堡菜单修复及现有全部内容。
-
-覆盖方式：将 src 文件夹复制到仓库根目录并选择替换。
+Copy the src and public folders into the repository root and replace existing files.
+This update includes:
+- Volunteer entries split into individual cards
+- New 04 Stage Hosting & Speaking category
+- Mobile image optimization, lazy loading, fallback handling, and 30-day static cache headers
+- Existing mobile navigation fix retained
+- Photography archive remains at 61 images; P05/P07/P09/P14/P25/P36/P51/P64 remain removed
