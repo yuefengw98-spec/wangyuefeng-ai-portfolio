@@ -66,22 +66,22 @@ function renderVideoLive(){
   initReveal();
 }
 function renderNewMediaDesign(){
-  const posterImages=Array.from({length:11},(_,i)=>`assets/archive/new-media/poster_${95+i}.webp`);
+  const posterImages=Array.from({length:11},(_,i)=>`assets/archive/new-media/poster_${String(i+1).padStart(2,'0')}.webp`);
   app.innerHTML=`<div class="page topic-page">${pageHero('NEW MEDIA LAYOUT DESIGN','新媒体排版创作','')}<div class="case-wrap topic-page-wrap"><section class="series-section reveal"><h2>校园安全主题科普海报系列</h2><div class="new-media-poster-series">${posterImages.map(src=>`<figure class="series-image-card"><img src="${src}" alt="校园安全主题科普海报系列" loading="lazy"></figure>`).join('')}</div></section></div></div>`;
   initReveal();
 }
 function renderAigcDesign(){
   const dance=[
-    'assets/archive/aigc/dance_01.webp',
-    'assets/archive/aigc/dance_02.webp',
-    'assets/archive/aigc/dance_03.webp'
+    'assets/archive/aigc/dance_01_mobile_v2.webp',
+    'assets/archive/aigc/dance_02_mobile_v2.webp',
+    'assets/archive/aigc/dance_03_mobile_v2.webp'
   ];
   const frost=[
-    'assets/archive/aigc/frost_03.webp',
-    'assets/archive/aigc/frost_01.webp',
-    'assets/archive/aigc/frost_02.webp'
+    'assets/archive/aigc/frost_03_mobile_v2.webp',
+    'assets/archive/aigc/frost_01_mobile_v2.webp',
+    'assets/archive/aigc/frost_02_mobile_v2.webp'
   ];
-  const gallery=(images,title)=>`<div class="aigc-board-grid">${images.map((src,i)=>`<figure class="series-image-card${i===0?' is-wide':''}"><img src="${src}" alt="${title}" loading="lazy"></figure>`).join('')}</div>`;
+  const gallery=(images,title)=>`<div class="aigc-board-grid">${images.map((src,i)=>`<figure class="series-image-card${i===0?' is-wide':''}"><img src="${src}" alt="${title}" loading="${i===0?'eager':'lazy'}" decoding="async"${i===0?' fetchpriority="high"':''}></figure>`).join('')}</div>`;
   app.innerHTML=`<div class="page topic-page">${pageHero('AIGC CREATIVE CONCEPT DESIGN','AIGC概念设计与IP视觉开发','')}<div class="case-wrap topic-page-wrap"><section class="series-section reveal"><h2>气韵东方·舞愈三部曲 概念视觉设计</h2>${gallery(dance,'气韵东方·舞愈三部曲 概念视觉设计')}</section><section class="series-section series-section-divided reveal"><h2>霜元四象限｜冰雪主题原创IP视觉体系</h2>${gallery(frost,'霜元四象限｜冰雪主题原创IP视觉体系')}</section></div></div>`;
   initReveal();
 }
