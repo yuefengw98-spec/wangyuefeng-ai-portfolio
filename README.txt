@@ -1,7 +1,7 @@
-Copy the src and public folders into the repository root and replace existing files.
-This update includes:
-- Volunteer entries split into individual cards
-- New 04 Stage Hosting & Speaking category
-- Mobile image optimization, lazy loading, fallback handling, and 30-day static cache headers
-- Existing mobile navigation fix retained
-- Photography archive remains at 61 images; P05/P07/P09/P14/P25/P36/P51/P64 remain removed
+本次更新：
+1. 在“央视网文体教育事业群”之后、“环球网文旅事业部”之前新增“新华社新闻信息中心”实习经历。
+2. 新增岗位：内容策划与编辑实习生（2026.07—至今）。
+3. 将首页形象照及移动端头像替换为最新照片。
+4. 保留此前的导航修复、经历分类、摄影图库与其他页面内容。
+
+覆盖方法：将本压缩包中的 src 和 public 复制到仓库根目录并选择替换。
