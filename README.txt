@@ -1,6 +1,10 @@
-Update summary:
-1. Rename 数据研究 / 数据与研究 to 学术科研 across desktop navigation, mobile navigation, homepage section, and research archive page.
-2. Add homepage identity tags: 新闻学专业 / AI内容与产品实践.
-3. Update homepage positioning to 新闻学 × AI内容与产品实践 × 数字传播研究.
-4. Update about copy and social sharing description.
-5. Preserve all existing routes, mobile navigation fixes, images, experience content, and archive pages.
+手机端专题页与内容档案页布局修复包
+
+覆盖内容：
+1. 内容与视觉作品档案手机端卡片恢复为完整单列卡片，图片、标题、入口按钮不再散开。
+2. AIGC专题页手机端改为单列原比例展板，解决大面积空白和图片不显示。
+3. 新媒体排版创作专题页手机端使用双列海报网格。
+4. 新增版本化轻量WebP素材，绕过浏览器和Cloudflare旧缓存。
+5. 桌面端原布局保留。
+
+使用：将本压缩包内的 src 与 public 复制到仓库根目录并选择替换。
