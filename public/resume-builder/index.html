@@ -1,0 +1,1490 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="个人简历制作平台 Resume Builder：从真实经历出发，针对不同岗位整理简历。事实底库、修改对照与实时预览，一个求职工作台。"
+    />
+    <meta name="theme-color" content="#f6f7f9" />
+    <title>个人简历制作平台 Resume Builder</title>
+    <link
+      rel="icon"
+      type="image/jpeg"
+      href="./assets/resume-builder-logo.jpg"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./account-pages.css" />
+    <link rel="stylesheet" href="./resume-layout.css" />
+    <script src="./vendor/jszip.min.js" defer></script>
+    <script src="./resume-parser.js" defer></script>
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <div id="homePage" class="home-page home-v2">
+      <header class="home-nav home-v2-nav">
+        <a
+          class="home-brand"
+          href="#home"
+          aria-label="个人简历制作平台 Resume Builder 首页"
+        >
+          <img
+            class="brand-logo"
+            src="./assets/resume-builder-logo.jpg"
+            width="812"
+            height="812"
+            alt=""
+          />
+          <span class="brand-name"
+            ><strong>个人简历制作平台</strong
+            ><small>Resume Builder</small></span
+          >
+        </a>
+        <nav aria-label="首页导航">
+          <a href="#templates">精选模板</a>
+          <a href="#features">产品功能</a>
+          <a href="#how-it-works">如何使用</a>
+          <a href="#privacy">隐私与原则</a>
+        </nav>
+        <button class="button primary home-nav-cta" data-enter>
+          进入工作台 <span aria-hidden="true">→</span>
+        </button>
+      </header>
+
+      <main id="home">
+        <section class="hero home-v2-hero">
+          <div class="hero-copy home-v2-copy">
+            <p class="release-label">
+              <span></span> 基于真实经历 · 为不同岗位而整理
+            </p>
+            <h1>一份真实经历，<br /><em>适配不同岗位。</em></h1>
+            <p class="hero-description">
+              导入现有简历，围绕真实经历整理内容、匹配岗位重点，<br
+                class="desktop-break"
+              />为不同投递机会保存不同版本。
+            </p>
+            <div class="hero-actions compact-actions">
+              <button class="button primary large" data-enter>
+                进入工作台 <span aria-hidden="true">→</span>
+              </button>
+              <button class="home-example-link" id="homeDemo" type="button">
+                查看示例 <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+            <div class="hero-principles home-v2-principles">
+              <span>✓ 真实经历</span><span>✓ 岗位适配</span
+              ><span>✓ 修改可追溯</span>
+            </div>
+          </div>
+
+          <div
+            class="hero-visual home-product-preview"
+            aria-label="岗位适配工作台缩略图"
+          >
+            <div class="product-preview-shell">
+              <div class="preview-appbar">
+                <div class="preview-brand-mini">
+                  <span class="preview-logo-dot">R</span><b>Resume Builder</b>
+                </div>
+                <div class="preview-app-actions"><i></i><i></i><i></i></div>
+              </div>
+              <div class="preview-workspace">
+                <aside class="preview-left-rail">
+                  <span class="rail-active"></span><span></span><span></span
+                  ><span></span>
+                </aside>
+                <div class="preview-job-panel">
+                  <div class="preview-block-title">
+                    <small>目标岗位</small><b>内容运营</b>
+                  </div>
+                  <div class="preview-divider"></div>
+                  <small class="preview-label">岗位重点</small>
+                  <div class="preview-chips">
+                    <span>内容策划</span><span>数据分析</span
+                    ><span>用户运营</span>
+                  </div>
+                  <small class="preview-label">AI 智能体辅助修改</small>
+                  <div class="preview-compare">
+                    <div>
+                      <em>原文</em>
+                      <p>参与账号内容制作与数据整理。</p>
+                    </div>
+                    <span>→</span>
+                    <div>
+                      <em>调整后</em>
+                      <p>围绕用户反馈整理内容重点与数据表现。</p>
+                    </div>
+                  </div>
+                  <small class="preview-label">事实核验</small>
+                  <div class="preview-checks">
+                    <span>✓ 数字一致</span><span>✓ 原文可追溯</span>
+                  </div>
+                </div>
+                <div class="preview-paper-panel">
+                  <div class="preview-paper">
+                    <div class="paper-person">
+                      <div><b>王同学</b><small>内容运营 · 岗位版本</small></div>
+                      <i></i>
+                    </div>
+                    <div class="paper-rule"></div>
+                    <h6>教育经历</h6>
+                    <p class="line w82"></p>
+                    <p class="line w62"></p>
+                    <h6>项目经历</h6>
+                    <p class="line w92"></p>
+                    <p class="line w87"></p>
+                    <p class="line w68"></p>
+                    <h6>技能与证书</h6>
+                    <div class="paper-tags">
+                      <span>内容策划</span><span>数据分析</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="templates" class="home-v2-section home-template-section">
+          <div class="home-v2-heading template-showcase-heading">
+            <div>
+              <p class="panel-kicker">精选高级模板</p>
+              <h2>少而精，直接编辑与下载。</h2>
+            </div>
+            <p>
+              只保留 3 套平台原生 A4 模板。可进入工作台继续编辑，也可直接下载
+              PDF 或 Word / WPS 可编辑模板。
+            </p>
+          </div>
+          <div class="home-template-grid">
+            <article class="home-template-card">
+              <div class="home-native-template-preview native-classic">
+                <div class="hnt-head"><b>姓名</b><i></i></div>
+                <span></span>
+                <h6>教育经历</h6>
+                <p></p>
+                <p></p>
+                <h6>项目经历</h6>
+                <p></p>
+                <p></p>
+              </div>
+              <div>
+                <span>稳重 · 通用</span>
+                <h3>经典商务</h3>
+                <p>黑白分明、信息清晰，适合大多数岗位与正式投递。</p>
+                <div class="home-template-actions">
+                  <button data-home-template-use="classic">使用模板</button
+                  ><button data-home-template-pdf="classic">PDF</button
+                  ><button data-home-template-word="classic">Word</button>
+                </div>
+              </div>
+            </article>
+            <article class="home-template-card">
+              <div class="home-native-template-preview native-modern">
+                <div class="hnt-band"></div>
+                <div class="hnt-head"><b>姓名</b><i></i></div>
+                <span></span>
+                <h6>教育经历</h6>
+                <p></p>
+                <p></p>
+                <h6>项目经历</h6>
+                <p></p>
+                <p></p>
+              </div>
+              <div>
+                <span>简洁 · 淡蓝</span>
+                <h3>现代简约</h3>
+                <p>淡蓝色顶栏配矩形证件照，简洁利落且保持正式感。</p>
+                <div class="home-template-actions">
+                  <button data-home-template-use="modern">使用模板</button
+                  ><button data-home-template-pdf="modern">PDF</button
+                  ><button data-home-template-word="modern">Word</button>
+                </div>
+              </div>
+            </article>
+            <article class="home-template-card">
+              <div class="home-native-template-preview native-editorial">
+                <div class="hnt-head"><b>姓名</b><i></i></div>
+                <span></span>
+                <h6>教育经历</h6>
+                <p></p>
+                <p></p>
+                <h6>项目经历</h6>
+                <p></p>
+                <p></p>
+              </div>
+              <div>
+                <span>清爽 · 校招</span>
+                <h3>校招清爽</h3>
+                <p>淡蓝色模块标题与轻柔照片阴影，适合校招和实习。</p>
+                <div class="home-template-actions">
+                  <button data-home-template-use="editorial">使用模板</button
+                  ><button data-home-template-pdf="editorial">PDF</button
+                  ><button data-home-template-word="editorial">Word</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <p class="home-template-note">
+            PDF 按 A4 打印；Word 下载为可在 Microsoft Word / WPS 中继续修改的
+            .doc 文件。占位内容需替换为个人真实经历。
+          </p>
+        </section>
+
+        <section id="features" class="home-v2-section capability-section">
+          <div class="home-v2-heading">
+            <p class="panel-kicker">核心能力</p>
+            <h2>从真实经历，到岗位版本。</h2>
+          </div>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <span class="capability-icon" aria-hidden="true">⇧</span>
+              <div>
+                <small>01</small>
+                <h3>导入现有经历</h3>
+                <p>上传 PDF、Word 或粘贴文字，整理已有经历。</p>
+              </div>
+            </article>
+            <article class="capability-card">
+              <span class="capability-icon" aria-hidden="true">◎</span>
+              <div>
+                <small>02</small>
+                <h3>看清岗位重点</h3>
+                <p>粘贴岗位描述，查看需要重点表达的内容。</p>
+              </div>
+            </article>
+            <article class="capability-card">
+              <span class="capability-icon" aria-hidden="true">↔</span>
+              <div>
+                <small>03</small>
+                <h3>每次修改都看得见</h3>
+                <p>保留原始表述，对照查看、接受或继续编辑。</p>
+              </div>
+            </article>
+            <article class="capability-card">
+              <span class="capability-icon" aria-hidden="true">▱</span>
+              <div>
+                <small>04</small>
+                <h3>一个岗位，一个版本</h3>
+                <p>基于同一份经历，为不同岗位保存投递版本。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="how-it-works" class="home-v2-section process-section">
+          <div class="home-v2-heading process-heading">
+            <p class="panel-kicker">如何使用</p>
+            <h2>简单四步，完成一份岗位简历。</h2>
+          </div>
+          <div class="process-line" aria-label="四步使用流程">
+            <article>
+              <span>01</span>
+              <div>
+                <h3>导入经历</h3>
+                <p>上传已有简历</p>
+              </div>
+            </article>
+            <i aria-hidden="true">→</i>
+            <article>
+              <span>02</span>
+              <div>
+                <h3>目标岗位</h3>
+                <p>粘贴 JD</p>
+              </div>
+            </article>
+            <i aria-hidden="true">→</i>
+            <article>
+              <span>03</span>
+              <div>
+                <h3>整理修改</h3>
+                <p>调整重点和表达</p>
+              </div>
+            </article>
+            <i aria-hidden="true">→</i>
+            <article>
+              <span>04</span>
+              <div>
+                <h3>保存版本</h3>
+                <p>用于本次投递</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="privacy" class="home-v2-section trust-section">
+          <div class="trust-strip">
+            <article>
+              <span class="trust-icon" aria-hidden="true">⌂</span>
+              <div>
+                <h3>本地优先保存</h3>
+                <p>默认资料保存在当前浏览器。</p>
+              </div>
+            </article>
+            <span class="trust-separator" aria-hidden="true"></span>
+            <article>
+              <span class="trust-icon" aria-hidden="true">◇</span>
+              <div>
+                <h3>不虚构经历</h3>
+                <p>不会自动补写未提供的成果和数据。</p>
+              </div>
+            </article>
+            <span class="trust-separator" aria-hidden="true"></span>
+            <article>
+              <span class="trust-icon" aria-hidden="true">↩</span>
+              <div>
+                <h3>修改可追溯</h3>
+                <p>保留原始经历与当前版本。</p>
+              </div>
+            </article>
+            <a class="trust-link" href="#privacy" aria-label="了解隐私与原则"
+              >了解隐私与原则 →</a
+            >
+          </div>
+        </section>
+      </main>
+
+      <footer class="home-footer home-v2-footer">
+        <a
+          class="home-brand"
+          href="#home"
+          aria-label="个人简历制作平台 Resume Builder 首页"
+        >
+          <img
+            class="brand-logo"
+            src="./assets/resume-builder-logo.jpg"
+            width="812"
+            height="812"
+            alt=""
+          />
+          <span class="brand-name"
+            ><strong>个人简历制作平台</strong
+            ><small>Resume Builder</small></span
+          >
+        </a>
+        <nav aria-label="页脚导航">
+          <a href="#templates">精选模板</a><a href="#features">产品功能</a
+          ><a href="#how-it-works">如何使用</a><a href="#privacy">隐私与原则</a>
+        </nav>
+        <p>让每一段经历，都更清楚地被看见。</p>
+      </footer>
+    </div>
+    <section id="authPage" class="auth-page" hidden>
+      <div class="auth-ambient"></div>
+      <button class="auth-back" id="authBack">← 返回首页</button>
+      <div class="auth-layout">
+        <div class="auth-story">
+          <a class="home-brand nova-brand" href="#home"
+            ><img
+              class="brand-logo"
+              src="./assets/resume-builder-logo.jpg"
+              width="812"
+              height="812"
+              alt=""
+            /><span class="brand-name"
+              ><strong>个人简历制作平台</strong
+              ><small>Resume Builder</small></span
+            ></a
+          >
+          <div class="auth-quote">
+            <span>✦</span>
+            <h2>一份底库，<br />管理你的整个求职过程。</h2>
+            <p>保存简历、岗位版本与投递记录，在当前浏览器继续编辑。</p>
+          </div>
+          <div class="auth-proof">
+            <div class="proof-paper"></div>
+            <div><b>A4 READY</b><span>固定版式 · 实时预览</span></div>
+          </div>
+        </div>
+        <div class="auth-card-wrap">
+          <div class="auth-card">
+            <div class="auth-tabs">
+              <button class="active" data-auth-tab="login">登录</button
+              ><button data-auth-tab="signup">注册</button>
+            </div>
+            <div id="loginPane" class="auth-pane">
+              <h1>欢迎回来</h1>
+              <p>继续编辑你的简历与求职版本。</p>
+              <form id="loginForm">
+                <label
+                  >邮箱<input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="you@example.com"
+                    required /></label
+                ><label
+                  >密码
+                  <div class="password-field">
+                    <input
+                      type="password"
+                      id="loginPassword"
+                      placeholder="至少 6 位"
+                      minlength="6"
+                      required
+                    /><button
+                      type="button"
+                      data-toggle-password="loginPassword"
+                    >
+                      显示
+                    </button>
+                  </div></label
+                >
+                <div class="auth-row">
+                  <label class="check-row"
+                    ><input type="checkbox" checked />记住我</label
+                  ><button type="button" class="link-button">忘记密码？</button>
+                </div>
+                <button class="button dark auth-submit" type="submit">
+                  登录工作台 <span>→</span>
+                </button>
+              </form>
+              <div class="auth-separator"><span>或</span></div>
+              <button class="social-button" id="demoLogin">
+                <span>✦</span>使用演示账户快速进入</button
+              ><small class="auth-tip">本地账户 · 资料保存在当前浏览器。</small>
+            </div>
+            <div id="signupPane" class="auth-pane" hidden>
+              <h1>创建账户</h1>
+              <p>保存你的简历、模板与岗位版本。</p>
+              <form id="signupForm">
+                <label
+                  >昵称<input
+                    type="text"
+                    id="signupName"
+                    placeholder="怎么称呼你"
+                    maxlength="30"
+                    required /></label
+                ><label
+                  >邮箱<input
+                    type="email"
+                    id="signupEmail"
+                    placeholder="you@example.com"
+                    required /></label
+                ><label
+                  >密码
+                  <div class="password-field">
+                    <input
+                      type="password"
+                      id="signupPassword"
+                      placeholder="至少 6 位"
+                      minlength="6"
+                      required
+                    /><button
+                      type="button"
+                      data-toggle-password="signupPassword"
+                    >
+                      显示
+                    </button>
+                  </div></label
+                ><label class="check-row agreement"
+                  ><input
+                    type="checkbox"
+                    required
+                  />我已阅读并同意服务条款与隐私说明</label
+                ><button class="button dark auth-submit" type="submit">
+                  创建账户 <span>→</span>
+                </button>
+              </form>
+              <small class="auth-tip">账户信息仅用于本机登录。</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="dashboardPage" class="dashboard-page" hidden>
+      <aside class="dash-sidebar">
+        <a class="dash-brand" href="#dashboard"
+          ><img
+            class="brand-logo"
+            src="./assets/resume-builder-logo.jpg"
+            width="812"
+            height="812"
+            alt=""
+          />
+          <div><b>个人简历制作平台</b><small>Resume Builder</small></div></a
+        ><button class="dash-primary" id="dashNewResume">＋ 新建简历</button>
+        <nav>
+          <button class="active"><span>⌂</span>工作台</button
+          ><button id="dashMyResumes">
+            <span>▤</span>我的简历 <em id="dashResumeCount">0</em></button
+          ><button id="dashMatch"><span>✦</span>岗位匹配</button
+          ><button id="dashApplications"><span>↗</span>求职记录</button
+          ><button id="dashInterview"><span>◉</span>面试准备</button>
+        </nav>
+        <div class="dash-divider"></div>
+        <nav>
+          <button id="dashTemplates"><span>□</span>模板样式</button
+          ><button id="dashAccount"><span>⚙</span>账户设置</button>
+        </nav>
+        <div class="dash-user">
+          <span id="dashAvatar">Y</span>
+          <div>
+            <b id="dashUserName">演示用户</b
+            ><small id="dashUserEmail">demo@resume.ai</small>
+          </div>
+          <button id="logoutButton" title="退出登录">↗</button>
+        </div>
+      </aside>
+      <main class="dash-main">
+        <header class="dash-top">
+          <div>
+            <h1>下午好，<span id="dashGreetingName">演示用户</span></h1>
+            <p>继续完善你的简历，或为新的岗位创建一个版本。</p>
+          </div>
+          <div class="dash-top-actions">
+            <button class="icon-btn" title="通知">◌</button
+            ><button class="button dark" id="dashUpload">
+              导入简历 <span>＋</span>
+            </button>
+          </div>
+        </header>
+        <section class="dash-hero">
+          <div class="dash-glow"></div>
+          <div>
+            <span class="ai-pill dark-pill"><i></i> AI Resume Builder</span>
+            <h2>先建立一份主简历，<br />后续岗位直接复用。</h2>
+            <p>
+              第一次手动完成建档并自动保存。以后只需填写目标岗位或
+              JD，生成独立投递版本。
+            </p>
+            <div class="dash-hero-actions">
+              <button class="button light" id="dashStart">
+                创建主简历 <span>→</span></button
+              ><button class="button dark-glass" id="dashDemo">
+                载入演示资料
+              </button>
+            </div>
+          </div>
+          <div class="dash-paper">
+            <span class="paper-status">A4 READY</span>
+            <div class="dash-paper-inner">
+              <div><b>我的简历</b><small></small></div>
+              <i class="photo-dot"></i>
+              <h6>教育经历</h6>
+              <p></p>
+              <p></p>
+              <h6>实习经历</h6>
+              <p></p>
+              <p></p>
+              <p></p>
+              <h6>项目经历</h6>
+              <p></p>
+              <p></p>
+            </div>
+          </div>
+        </section>
+        <section class="dash-content-grid">
+          <div class="dash-resumes">
+            <div class="dash-section-head">
+              <div>
+                <h3>我的简历</h3>
+                <p>最近编辑</p>
+              </div>
+              <button id="dashViewAll">查看全部 →</button>
+            </div>
+            <div class="resume-cards">
+              <article class="resume-card add-card" id="dashAddCard">
+                <div>＋</div>
+                <b>创建主简历</b><span>从空白开始填写一次</span>
+              </article>
+              <article
+                class="resume-card existing-card"
+                id="dashOpenEditor"
+                hidden
+              >
+                <div class="resume-thumb">
+                  <div class="thumb-head"><b>我的简历</b><i></i></div>
+                  <h6>教育经历</h6>
+                  <p></p>
+                  <h6>实习经历</h6>
+                  <p></p>
+                  <p></p>
+                  <h6>项目经历</h6>
+                  <p></p>
+                </div>
+                <div class="resume-card-info">
+                  <div><b>主简历</b><span>经典商务 · A4</span></div>
+                  <em>刚刚</em>
+                </div>
+              </article>
+            </div>
+          </div>
+          <aside class="dash-side">
+            <div class="dash-section-head">
+              <div>
+                <h3>快速开始</h3>
+                <p>常用操作</p>
+              </div>
+            </div>
+            <button class="quick-action" id="quickUpload">
+              <span class="qa-icon">⇧</span>
+              <div>
+                <b>导入已有简历</b><small>可选功能 · PDF / Word / 图片</small>
+              </div>
+              <em>→</em></button
+            ><button class="quick-action" id="quickOptimize">
+              <span class="qa-icon">✦</span>
+              <div><b>按岗位优化</b><small>粘贴 JD · 调整重点</small></div>
+              <em>→</em></button
+            ><button class="quick-action">
+              <span class="qa-icon">▦</span>
+              <div><b>选择简历样式</b><small>3 套 A4 原生模板</small></div>
+              <em>→</em>
+            </button>
+            <div class="tip-card">
+              <span>今日建议</span>
+              <p>一页简历里，每段经历优先保留 2–3 条最有结果的 bullet。</p>
+              <button id="tipEditor">去优化 →</button>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </section>
+
+    <div id="workspacePage" class="app-shell" hidden>
+      <header class="topbar">
+        <button
+          class="brand-lockup brand-button"
+          id="backHome"
+          aria-label="个人简历制作平台 Resume Builder，返回产品首页"
+        >
+          <img
+            class="brand-logo"
+            src="./assets/resume-builder-logo.jpg"
+            width="812"
+            height="812"
+            alt=""
+          /><span class="brand-name"
+            ><strong>个人简历制作平台</strong
+            ><small>Resume Builder</small></span
+          >
+        </button>
+        <div class="topbar-actions">
+          <button class="button ghost" id="backDashboard">工作台</button
+          ><span class="privacy-badge"><i></i> 浏览器本地保存</span
+          ><button class="button dark" id="saveVersion">保存版本</button>
+        </div>
+      </header>
+      <div class="app-layout">
+        <aside class="sidebar">
+          <button class="button primary" id="newResume">＋ 新建简历</button>
+          <nav aria-label="工作台导航">
+            <button data-nav="resumes">▤ <span>我的简历</span></button
+            ><button data-nav="matching" class="active">
+              ⌘ <span>岗位匹配</span></button
+            ><button data-nav="applications">↗ <span>求职记录</span></button
+            ><button data-nav="interview">◉ <span>面试准备</span></button>
+          </nav>
+          <div class="sidebar-bottom">
+            <span class="local-dot"></span><b>本地优先</b>
+            <p>主简历不会随岗位修改。<br />每个版本独立保存。</p>
+            <button class="mini-button" id="exportBackup">导出备份</button
+            ><button class="text-button" id="restoreBackup">恢复备份</button
+            ><input id="backupFile" type="file" accept=".json" hidden /><button
+              class="text-button"
+              id="clearData"
+            >
+              清空本机资料
+            </button><button class="text-button" id="betaFeedback">内测反馈</button>
+          </div>
+        </aside>
+        <main class="workspace">
+          <section class="panel agent-panel">
+            <div class="panel-heading">
+              <div>
+                <p class="panel-kicker">YOUR CAREER, IN FOCUS</p>
+                <h2>主简历与岗位版本</h2>
+              </div>
+              <div class="panel-heading-tools">
+                <button
+                  type="button"
+                  class="counter ai-engine-button"
+                  id="aiEngineButton"
+                >
+                  启用免费 AI</button
+                ><span class="counter" id="modeBadge">规则模式</span>
+              </div>
+            </div>
+            <p class="agent-intro">
+              主简历只需建立一次。后续输入目标岗位或
+              JD，基于已有经历生成独立版本。
+            </p>
+            <div class="vault-bar">
+              <div>
+                <b id="vaultTitle">先建立一份主简历</b
+                ><small id="vaultMeta"
+                  >手动填写为主，文件解析作为可选导入方式</small
+                >
+              </div>
+              <button class="button ghost" id="openImport">导入已有简历</button>
+            </div>
+            <section class="ai-score-card" id="aiScoreCard">
+              <div class="ai-score-head">
+                <div>
+                  <span>AI RESUME REVIEW</span>
+                  <h3>AI 简历评估打分</h3>
+                  <p id="aiScoreScope">未填写 JD 时，仅评估简历基础质量。</p>
+                </div>
+                <strong id="aiOverallScore">—</strong>
+              </div>
+              <div class="ai-score-grid">
+                <div>
+                  <span
+                    >信息完整度 <b id="scoreCompletenessValue">0 / 25</b></span
+                  ><i><em id="scoreCompletenessBar"></em></i>
+                </div>
+                <div>
+                  <span
+                    >经历证据与成果 <b id="scoreEvidenceValue">0 / 25</b></span
+                  ><i><em id="scoreEvidenceBar"></em></i>
+                </div>
+                <div>
+                  <span
+                    >清晰度与可解析性
+                    <b id="scoreReadabilityValue">0 / 20</b></span
+                  ><i><em id="scoreReadabilityBar"></em></i>
+                </div>
+                <div>
+                  <span>事实可核验 <b id="scoreTrustValue">0 / 10</b></span
+                  ><i><em id="scoreTrustBar"></em></i>
+                </div>
+                <div>
+                  <span
+                    >岗位相关性 <b id="scoreRelevanceValue">待填写 JD</b></span
+                  ><i><em id="scoreRelevanceBar"></em></i>
+                </div>
+              </div>
+              <p class="ai-score-method" id="aiScoreNote">
+                这是可解释的辅助评估，不是任何 ATS
+                的官方分数，也不代表面试概率。
+              </p>
+              <details class="ai-score-explanation">
+                <summary>查看评分口径</summary>
+                <p>
+                  完整度 25、行动与结果证据 25、清晰可解析 20、事实可核验
+                  10、岗位相关性 20。未填写 JD 时不计算岗位相关性，其余项目按
+                  100 分换算。
+                </p>
+              </details>
+            </section>
+            <details class="schema-editor-panel" open>
+              <summary>
+                编辑简历内容 <span>评分后直接修改字段、模块、排序与自定义板块</span>
+              </summary>
+              <button type="button" class="mini-button" id="showSourceDocument">
+                查看原文</button
+              ><button type="button" class="mini-button" id="starOptimize">
+                STAR 优化
+              </button>
+              <div id="resumeEditor"></div>
+            </details>
+            <section class="ai-agent-assist">
+              <div class="ai-agent-heading">
+                <div>
+                  <span>AI AGENT</span>
+                  <h3>AI 智能体辅助修改</h3>
+                  <p>
+                    基于主简历和目标岗位发现问题、生成候选表述；所有修改都要由你确认，不编造数字、工具、职责和成果。
+                  </p>
+                </div>
+                <b>原文保护</b>
+              </div>
+              <div class="agent-composer">
+                <label class="field-label" for="agentPrompt"
+                  >告诉 AI 智能体你想检查或修改什么</label
+                ><textarea
+                  id="agentPrompt"
+                  maxlength="1000"
+                  placeholder="例如：检查经历是否清楚、找出缺少结果证据的描述"
+                ></textarea>
+                <div class="composer-bottom">
+                  <span>基于已选事实生成候选，不直接覆盖主简历</span
+                  ><button class="button primary" id="sendPrompt">
+                    发送 ↑
+                  </button>
+                </div>
+                <div class="quick-prompts">
+                  <button data-prompt="检查简历">全面检查简历</button
+                  ><button data-prompt="检查经历是否有行动和结果证据">
+                    检查行动与结果</button
+                  ><button data-prompt="科研转产品">科研经历转岗位语言</button>
+                </div>
+                <p id="agentResponse" class="agent-response" role="status">
+                  我会保留原文，标出问题并给出可确认的候选修改；不会补写你没有提供的成果。
+                </p>
+                <div class="agent-task-actions">
+                  <button type="button" class="mini-button" id="cancelAgentTask" hidden>取消本次 AI</button>
+                  <button type="button" class="mini-button" id="retryAgentTask" hidden>重试上次任务</button>
+                </div>
+              </div>
+              <div class="agent-suggestions-head">
+                <h4>智能体修改候选</h4>
+                <span>接受后才进入当前岗位版本</span>
+              </div>
+              <div id="suggestionList" class="suggestion-list"></div>
+            </section>
+            <details class="facts-panel">
+              <summary>
+                事实底库
+                <span
+                  ><b id="factCount">0</b> 条 · 选择允许 AI 使用的真实经历</span
+                >
+              </summary>
+              <div id="factList" class="evidence-list"></div>
+            </details>
+            <details id="targetDetails">
+              <summary>
+                目标岗位 <span id="targetSummary">填写 JD，查看关键词覆盖</span>
+              </summary>
+              <div class="field-grid">
+                <label class="field-label"
+                  >目标公司<input
+                    id="companyInput"
+                    class="text-input"
+                    placeholder="例如：小红书"
+                    maxlength="80" /></label
+                ><label class="field-label"
+                  >目标岗位<input
+                    id="roleInput"
+                    class="text-input"
+                    placeholder="例如：内容运营"
+                    maxlength="80"
+                /></label>
+              </div>
+              <label class="field-label" for="jdInput">岗位描述 / JD</label
+              ><textarea
+                id="jdInput"
+                placeholder="粘贴岗位职责和任职要求。JD 用来选择表达重点，不会成为你的个人经历。"
+                maxlength="20000"
+              ></textarea>
+              <div class="options-inline">
+                <label
+                  ><input
+                    id="privacyToggle"
+                    type="checkbox"
+                  />演示时隐藏手机号与邮箱</label
+                ><span>原文保护始终开启</span>
+              </div>
+              <button class="button primary analyze-button" id="analyzeButton">
+                分析岗位 & 整理建议 <span>→</span>
+              </button>
+            </details>
+          </section>
+          <section class="preview-panel" id="previewPanel">
+            <div class="preview-chrome">
+              <button
+                class="preview-collapse-toggle"
+                id="previewChromeToggle"
+                type="button"
+                aria-expanded="true"
+              >
+                收起工具
+              </button>
+              <div class="preview-toolbar">
+                <div>
+                  <p class="panel-kicker">LIVE PREVIEW</p>
+                  <h2>实时简历画布</h2>
+                </div>
+                <span class="page-status" id="pageStatus">A4 预览</span
+                ><button id="compactResume" class="mini-button" hidden>
+                  可选精简内容
+                </button>
+              </div>
+              <div class="preview-settings">
+                <label class="template-picker-label"
+                  >模板<select id="templateSelect">
+                    <option value="classic">经典商务 · A4</option>
+                    <option value="modern">现代简约 · A4</option>
+                    <option value="editorial">校招清爽 · A4</option>
+                  </select></label
+                >
+                <div class="preview-actions">
+                  <button class="mini-button" id="copyResume">复制文字</button
+                  ><button class="button primary" id="exportPdf">
+                    导出 PDF ↗
+                  </button>
+                </div>
+              </div>
+              <div class="preview-zoombar" aria-label="简历预览缩放">
+                <button
+                  class="zoom-button"
+                  id="zoomOut"
+                  type="button"
+                  aria-label="缩小"
+                >
+                  −</button
+                ><button
+                  class="zoom-value"
+                  id="zoomValue"
+                  type="button"
+                  title="恢复适应窗口"
+                >
+                  适应</button
+                ><button
+                  class="zoom-button"
+                  id="zoomIn"
+                  type="button"
+                  aria-label="放大"
+                >
+                  ＋</button
+                ><span class="zoom-divider"></span
+                ><button class="zoom-fit" id="zoomWidth" type="button">
+                  适应宽度</button
+                ><button class="zoom-fit" id="zoomFit" type="button">
+                  整页</button
+                ><button class="zoom-fit" id="zoom100" type="button">
+                  100%</button
+                ><span class="zoom-divider"></span
+                ><button
+                  class="zoom-fit canvas-toolbar-toggle"
+                  id="canvasEditToggle"
+                  type="button"
+                >
+                  格式</button
+                ><button class="zoom-fit" id="canvasFullscreen" type="button">
+                  全屏
+                </button>
+              </div>
+              <div
+                class="canvas-tuning canvas-mini-editor"
+                id="canvasTuning"
+                hidden
+              >
+                <div
+                  class="canvas-mini-ribbon format-ribbon"
+                  role="toolbar"
+                  aria-label="简历排版工具栏"
+                >
+                  <div
+                    class="format-selection-chip"
+                    title="像 WPS 一样：直接点击右侧文字输入，工具栏调整当前文字"
+                  >
+                    <span class="format-selection-dot"></span>
+                    <div>
+                      <small>直接编辑</small
+                      ><b id="canvasSelectedTextLabel">点击右侧文字</b>
+                    </div>
+                  </div>
+                  <span class="canvas-ribbon-divider"></span>
+                  <section class="wps-ribbon-group canvas-font-group">
+                    <div class="canvas-ribbon-group wps-font-controls">
+                      <div class="wps-font-row wps-font-row-top">
+                      <select
+                        id="canvasCjkBodyFont"
+                        class="canvas-ribbon-select font-select-wide"
+                        title="中文字体"
+                        aria-label="中文字体"
+                      >
+                        <option value="simsun">宋体</option>
+                        <option value="simhei">黑体</option>
+                        <option value="yahei">微软雅黑</option>
+                        <option value="kaiti">楷体</option>
+                        <option value="fangsong">仿宋</option>
+                      </select>
+                      <select
+                        id="canvasLatinFont"
+                        class="canvas-ribbon-select font-select-wide"
+                        title="英文和数字字体"
+                        aria-label="英文和数字字体"
+                      >
+                        <option value="times">Times New Roman</option>
+                        <option value="arial">Arial</option>
+                        <option value="calibri">Calibri</option>
+                        <option value="georgia">Georgia</option>
+                      </select>
+                      </div>
+                      <div class="wps-font-row wps-font-row-bottom">
+                      <label class="canvas-number-box" title="字号"
+                        ><span>字号</span
+                        ><input
+                          id="canvasBodySize"
+                          type="number"
+                          min="7.5"
+                          max="32"
+                          step="0.1"
+                          inputmode="decimal"
+                        /><em>pt</em></label
+                      >
+                      <button
+                        type="button"
+                        class="format-icon-button"
+                        id="canvasBold"
+                        title="加粗"
+                        aria-pressed="false"
+                      >
+                        <b>B</b>
+                      </button>
+                      <label
+                        class="canvas-number-box compact-number"
+                        title="行距"
+                        ><span>行距</span
+                        ><input
+                          id="canvasLineHeight"
+                          type="number"
+                          min="1"
+                          max="2.2"
+                        step="0.01"
+                        inputmode="decimal"
+                      /></label>
+                      </div>
+                    </div>
+                    <small class="wps-ribbon-label">字体与段落</small>
+                  </section>
+                  <span class="canvas-ribbon-divider"></span>
+                  <section class="wps-ribbon-group wps-page-group">
+                    <div class="wps-page-controls">
+                      <details class="canvas-more-menu">
+                        <summary title="页面与默认样式">
+                          <span>▦</span> 页面
+                        </summary>
+                        <div class="canvas-more-popover">
+                          <label
+                            ><span>姓名字号</span>
+                            <div>
+                              <input
+                                id="canvasNameSize"
+                                type="number"
+                                min="16"
+                                max="32"
+                                step="0.5"
+                              /><em>pt</em>
+                            </div></label
+                          >
+                          <label
+                            ><span>标题字体</span>
+                            <div>
+                              <select id="canvasCjkHeadingFont">
+                                <option value="simhei">黑体</option>
+                                <option value="simsun">宋体</option>
+                                <option value="yahei">微软雅黑</option>
+                                <option value="kaiti">楷体</option>
+                              </select>
+                            </div></label
+                          >
+                          <label
+                            ><span>标题字号</span>
+                            <div>
+                              <input
+                                id="canvasHeadingSize"
+                                type="number"
+                                min="9"
+                                max="18"
+                                step="0.1"
+                              /><em>pt</em>
+                            </div></label
+                          >
+                          <label
+                            ><span>页边距</span>
+                            <div>
+                              <input
+                                id="canvasMargin"
+                                type="number"
+                                min="8"
+                                max="20"
+                                step="0.5"
+                              /><em>mm</em>
+                            </div></label
+                          >
+                          <label
+                            ><span>模块间距</span>
+                            <div>
+                              <input
+                                id="canvasSectionGap"
+                                type="number"
+                                min="1"
+                                max="10"
+                                step="0.1"
+                              /><em>mm</em>
+                            </div></label
+                          >
+                          <label
+                            ><span>照片宽度</span>
+                            <div>
+                              <input
+                                id="canvasPhotoSize"
+                                type="number"
+                                min="18"
+                                max="36"
+                                step="0.5"
+                              /><em>mm</em>
+                            </div></label
+                          >
+                          <label class="selected-module-row"
+                            ><span id="canvasSelectedLabel"
+                              >点击画布中的模块</span
+                            >
+                            <div>
+                              <input
+                                id="canvasSectionOffset"
+                                type="number"
+                                min="-3"
+                                max="12"
+                                step="0.1"
+                                disabled
+                              /><em>mm</em>
+                            </div></label
+                          >
+                        </div>
+                      </details>
+                      <button
+                        type="button"
+                        class="canvas-ribbon-button subtle-action"
+                        id="canvasClearText"
+                        title="清除当前文字的单独格式"
+                        disabled
+                      >
+                        清除当前
+                      </button>
+                      <button
+                        type="button"
+                        class="canvas-ribbon-button"
+                        id="canvasReset"
+                        title="恢复全部默认排版"
+                      >
+                        ↺ 默认
+                      </button>
+                    </div>
+                    <small class="wps-ribbon-label">页面与样式</small>
+                  </section>
+                </div>
+              </div>
+              <div class="match-summary">
+                <span>AI 综合评估<b id="structureScore">—</b></span
+                ><span>岗位关键词覆盖<b id="matchScore">—</b></span
+                ><span>关键词命中<b id="keywordScore">0 / 0</b></span>
+              </div>
+              <p class="score-disclaimer">
+                关键词覆盖为本地规则指标；AI 建议不是 ATS
+                官方评分，也不代表面试概率。
+              </p>
+              <div id="keywordList" class="keyword-row"></div>
+            </div>
+            <div id="paperViewport" class="paper-viewport">
+              <div class="paper-canvas">
+                <article
+                  id="resumeSheet"
+                  class="resume-sheet"
+                  aria-label="实时简历预览"
+                ></article>
+              </div>
+            </div>
+            <p class="preview-footnote">
+              可在左侧编辑内容，在右侧画布微调版式；导出前检查分页
+            </p>
+          </section>
+        </main>
+      </div>
+    </div>
+    <dialog id="importDialog" class="import-dialog">
+      <div class="dialog-heading">
+        <div>
+          <p class="panel-kicker">导入简历</p>
+          <h2>导入简历</h2>
+        </div>
+        <button
+          class="mini-button"
+          data-close="importDialog"
+          aria-label="关闭导入窗口"
+        >
+          ✕
+        </button>
+      </div>
+      <p class="dialog-note">
+        选择文件后自动解析并进入编辑器。已保存的版本保持不变。
+      </p>
+      <div class="upload-row">
+        <button class="button primary" id="chooseFile">选择简历文件</button
+        ><button class="mini-button" id="chooseEngine">解析方式</button
+        ><button class="mini-button" id="viewOriginal" hidden>
+          查看原 PDF（含原始联系方式）</button
+        ><input
+          id="resumeFile"
+          type="file"
+          accept=".pdf,.docx,.txt,.md,.jpg,.jpeg,.png"
+          hidden
+        /><span id="uploadStatus" role="status"
+          >PDF / DOCX / TXT / MD · 最大 10 MB；JPG / PNG 需启用本机 OCR</span
+        >
+      </div>
+      <div
+        id="parseProgress"
+        class="parse-progress"
+        role="status"
+        aria-live="polite"
+        hidden
+      >
+        <div class="parse-progress-head">
+          <div>
+            <b id="parseProgressLabel">准备解析</b
+            ><small id="parseProgressElapsed"></small>
+          </div>
+          <div class="parse-progress-actions">
+            <button type="button" class="mini-button" id="cancelParse" hidden>取消</button>
+            <button type="button" class="mini-button" id="retryParse" hidden>重试</button>
+            <strong id="parseProgressPercent">0%</strong>
+          </div>
+        </div>
+        <div class="parse-progress-track" aria-hidden="true">
+          <i id="parseProgressBar"></i>
+        </div>
+        <p>
+          显示的是实际解析阶段进度；AI
+          推理阶段会按后端完成节点更新，不用猜是否卡住。
+        </p>
+      </div>
+      <div id="parseReport" class="parse-report" role="status" hidden></div>
+      <div id="scanRecovery" class="scan-recovery" hidden>
+        <b>这是扫描件，当前没有可用文字层。</b>
+        <span>可选 OCR 不会随平台自动下载；你也可以直接手动建档。</span>
+        <div><button type="button" class="mini-button" id="ocrInstallHelp">安装 / 启用 OCR</button><button type="button" class="mini-button" id="ocrRetry">重新识别</button><button type="button" class="text-button" id="manualResume">手动建档</button></div>
+      </div>
+      <div class="profile-grid">
+        <div class="photo-field wide">
+          <div class="photo-uploader">
+            <div class="photo-preview-frame">
+              <img id="photoPreview" alt="证件照预览" hidden /><span
+                id="photoPlaceholder"
+                >证件照</span
+              >
+            </div>
+            <div>
+              <b>个人照片</b
+              ><small
+                >建议使用正式证件照，系统会自动裁切为 5:7
+                比例；照片仅保存在当前浏览器。</small
+              >
+              <div class="photo-actions">
+                <button type="button" class="mini-button" id="choosePhoto">
+                  上传照片</button
+                ><button
+                  type="button"
+                  class="text-button"
+                  id="removePhoto"
+                  hidden
+                >
+                  移除
+                </button>
+              </div>
+            </div>
+          </div>
+          <input
+            id="photoFile"
+            type="file"
+            accept="image/jpeg,image/png,image/webp"
+            hidden
+          /><input id="profilePhoto" type="hidden" />
+        </div>
+        <label
+          >姓名<input
+            class="text-input"
+            id="profileName"
+            maxlength="80" /></label
+        ><label
+          >所在城市<input
+            class="text-input"
+            id="profileLocation"
+            maxlength="80"
+        /></label>
+        <label
+          >手机号<input
+            class="text-input"
+            id="profilePhone"
+            maxlength="80" /></label
+        ><label
+          >邮箱<input class="text-input" id="profileEmail" maxlength="120"
+        /></label>
+        <label
+          >学校 / 专业 / 学历<input
+            class="text-input"
+            id="profileEducation"
+            maxlength="200" /></label
+        ><label
+          >教育时间 / 毕业时间<input
+            class="text-input"
+            id="profileGraduation"
+            maxlength="80"
+        /></label>
+        <label class="wide"
+          >作品集链接（只显示文字，不自动访问）<input
+            class="text-input"
+            id="profilePortfolio"
+            maxlength="300"
+        /></label>
+        <label class="wide"
+          >个人总结<textarea
+            id="profileSummary"
+            maxlength="1200"
+            placeholder="建议 2—3 句：核心能力 + 领域经验 + 岗位价值。避免空泛的性格描述。"
+          ></textarea>
+        </label>
+      </div>
+      <div id="parsedEntries" class="parsed-entries"></div>
+      <details class="raw-details">
+        <summary>查看或修正提取原文</summary>
+        <label class="field-label" for="sourceText"
+          >简历原文
+          <button class="mini-button" id="reparseText">
+            重新识别文字
+          </button></label
+        ><textarea
+          id="sourceText"
+          maxlength="60000"
+          placeholder="也可以直接粘贴你的简历文字。支持教育背景、实习经历、项目经历、技能等标题。"
+        ></textarea>
+      </details>
+      <label class="confirm-label"
+        ><input
+          type="checkbox"
+          id="confirmSource"
+        />我已核对原文与自动填写字段，并确认这些资料属于我或已获授权使用</label
+      >
+      <div class="dialog-footer">
+        <button class="text-button" id="loadDemo">载入虚构演示资料</button
+        ><button class="button primary" id="confirmImport">开始编辑 →</button>
+      </div>
+    </dialog>
+    <dialog id="engineDialog" class="import-dialog small-dialog">
+      <div class="dialog-heading">
+        <h2>解析方式</h2>
+        <button class="mini-button" data-close="engineDialog">✕</button>
+      </div>
+      <label class="field-label" for="parseEngine">选择处理位置</label
+      ><select id="parseEngine">
+        <option value="auto">精准解析 · 自动</option>
+        <option value="cloud">云端快速解析 · SiliconFlow</option>
+        <option value="browser-ai">免费浏览器 AI · Qwen3 1.7B</option>
+        <option value="local-qwen">本机 Ollama · Qwen</option>
+        <option value="local-text">基础版面提取 · 失败也保留文字</option>
+        <option value="browser">兼容解析 · 浏览器规则</option>
+      </select>
+      <p id="engineStatus" class="dialog-note">
+        “精准解析 · 自动”仅在已配置云端 API Key
+        时优先使用云端，并在上传前再次征求确认；否则使用本机模型。云端模式只发送本机提取的文字块，手机号和邮箱会先遮蔽。任何
+        AI 失败都会保留基础文字和版面，不清空主简历。
+      </p>
+    </dialog>
+    <dialog id="editDialog" class="import-dialog">
+      <div class="dialog-heading">
+        <h2>编辑这条经历</h2>
+        <button
+          class="mini-button"
+          data-close="editDialog"
+          aria-label="关闭编辑窗口"
+        >
+          ✕
+        </button>
+      </div>
+      <p class="dialog-note">
+        原文会保留。请不要把参与改成独立负责，或添加未经提供的数据；新增数字需先更新主简历原文。
+      </p>
+      <p id="editSource" class="source-quote"></p>
+      <textarea
+        id="editText"
+        maxlength="5000"
+        aria-label="修改后的经历表述"
+      ></textarea
+      ><label class="confirm-label"
+        ><input
+          id="confirmEdit"
+          type="checkbox"
+        />我确认修改后的职责、成果与实际经历一致</label
+      >
+      <div class="dialog-footer">
+        <button class="button primary" id="confirmEditButton">
+          保存到当前版本
+        </button>
+      </div>
+    </dialog>
+    <dialog id="listDialog" class="import-dialog">
+      <div class="dialog-heading">
+        <h2 id="listTitle">我的简历</h2>
+        <button
+          class="mini-button"
+          data-close="listDialog"
+          aria-label="关闭列表窗口"
+        >
+          ✕
+        </button>
+      </div>
+      <p class="dialog-note" id="listNote"></p>
+      <div id="listContent"></div>
+    </dialog>
+    <dialog id="confirmDialog" class="import-dialog small-dialog">
+      <div class="dialog-heading"><h2 id="confirmTitle">请确认</h2></div>
+      <p id="confirmMessage" class="dialog-note"></p>
+      <div class="dialog-footer">
+        <button class="mini-button" data-close="confirmDialog">取消</button
+        ><button class="button primary" id="confirmAction">确认</button>
+      </div>
+    </dialog>
+
+    <dialog id="optimizationDialog" class="import-dialog">
+      <div class="dialog-heading">
+        <h2>优化候选</h2>
+        <button class="mini-button" data-close="optimizationDialog">✕</button>
+      </div>
+      <div id="optimizationContent"></div>
+      <div class="dialog-footer">
+        <button id="cancelOptimization" class="mini-button" hidden>取消 AI 优化</button>
+        <button id="applyOptimization" class="button primary">确认应用</button>
+      </div>
+    </dialog>
+    <dialog id="photoCropDialog" class="import-dialog small-dialog">
+      <form method="dialog">
+        <div class="dialog-heading"><h2>裁剪证件照</h2></div>
+        <canvas
+          id="photoCropCanvas"
+          width="250"
+          height="350"
+          style="display: block; margin: auto; width: 180px; height: 252px"
+        ></canvas
+        ><label class="field-label"
+          >缩放<input
+            id="photoCropZoom"
+            type="range"
+            min="1"
+            max="3"
+            step=".01"
+            value="1" /></label
+        ><label class="field-label"
+          >左右位置<input
+            id="photoCropHorizontal"
+            type="range"
+            min="0"
+            max="1"
+            step=".01"
+            value=".5" /></label
+        ><label class="field-label"
+          >上下位置<input
+            id="photoCropVertical"
+            type="range"
+            min="0"
+            max="1"
+            step=".01"
+            value=".38"
+        /></label>
+        <div class="dialog-footer">
+          <button class="mini-button" value="cancel">取消</button
+          ><button class="button primary" value="save">应用照片</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="sourceDialog" class="import-dialog">
+      <div class="dialog-heading">
+        <h2 id="sourceDialogTitle">字段来源</h2>
+        <button class="mini-button" data-close="sourceDialog">✕</button>
+      </div>
+      <pre id="sourceContent" class="source-quote"></pre>
+      <button id="restoreSourceField" class="mini-button">恢复原始值</button>
+    </dialog>
+    <dialog id="betaFeedbackDialog" class="import-dialog small-dialog">
+      <div class="dialog-heading"><div><p class="panel-kicker">CLOSED BETA</p><h2>导出匿名诊断包</h2></div><button class="mini-button" data-close="betaFeedbackDialog">✕</button></div>
+      <p class="dialog-note">默认只包含平台版本、浏览器、模型状态、阶段耗时和安全错误摘要，不包含姓名、手机号、邮箱、文件名、简历正文或 AI 提示词。</p>
+      <label class="confirm-label"><input type="checkbox" id="includeAnonymousStructure"> 附带匿名化解析结构（仅字段是否存在、板块数量与字数区间）</label>
+      <div class="dialog-footer"><button class="mini-button" data-close="betaFeedbackDialog">取消</button><button class="button primary" id="exportDiagnosticPackage">导出 diagnostic-package.zip</button></div>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
